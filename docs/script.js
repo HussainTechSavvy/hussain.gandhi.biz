@@ -2,27 +2,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    // --- Typing Effect for Hero Section ---
-    const typingTextElement = document.getElementById('typing-text');
-    const textToType = "Hussain Gandhi";
-    let index = 0;
-    const typingSpeed = prefersReducedMotion ? 0 : 100;
-
-    function typeText() {
-        if (index < textToType.length) {
-            typingTextElement.textContent += textToType.charAt(index);
-            index++;
-            if (prefersReducedMotion) {
-                typingTextElement.textContent = textToType;
-                return;
-            }
-            setTimeout(typeText, typingSpeed);
-        }
-    }
-
-    // Start typing effect after a small delay
-    setTimeout(typeText, 500);
-
     // --- Sticky Navbar Background on Scroll ---
     const navbar = document.getElementById('navbar');
     window.addEventListener('scroll', () => {
