@@ -735,6 +735,32 @@ a:hover {
     font-size: 1.1rem;
 }
 
+.contact-details {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 16px 24px;
+    margin-bottom: 40px;
+    font-family: var(--font-mono);
+    font-size: 0.95rem;
+}
+
+.contact-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: var(--text-muted);
+}
+
+.contact-item a {
+    color: var(--text-muted);
+}
+
+.contact-item a:hover {
+    color: var(--accent-primary);
+}
+
 .social-links-large {
     margin-top: 64px;
     display: flex;

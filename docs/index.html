@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Hussain Gandhi | DevOps Engineer</title>
     <meta name="description"
-        content="Portfolio of Hussain Gandhi, DevOps Engineer at Improwised Technologies Pvt. Ltd., specializing in Kubernetes, GitOps, and Observability.">
+        content="Portfolio of Hussain Gandhi, DevOps Engineer with 3+ years building and operating cloud infrastructure across AWS, GCP, Azure, and DigitalOcean with Kubernetes, Terraform, Flux CD, and GitHub Actions.">
     <!-- Favicon -->
     <link rel="icon" type="image/svg+xml" href="favicon.svg">
     <!-- Fonts -->
@@ -51,12 +51,10 @@
                 <h1 class="hero-title">
                     <span class="accent-text">Hussain Gandhi</span><span class="cursor-blink">_</span>
                 </h1>
-                <h2 class="hero-subtitle">Building scalable infrastructure &amp; automating chaos.</h2>
+                <h2 class="hero-subtitle">Building scalable multi-cloud infrastructure &amp; automating chaos.</h2>
                 <p class="hero-desc">
-                    I am a DevOps Engineer focusing on scalable infrastructure, GitOps methodologies, and system
-                    observability.
-                    I bridge the gap between development and operations to ensure reliable, fast, and secure software
-                    delivery.
+                    DevOps engineer with 3+ years of experience building and operating cloud infrastructure for multi-tenant SaaS platforms.
+                    Specializing in Kubernetes, Terraform/Terragrunt, Flux CD GitOps, and end-to-end observability across AWS, GCP, Azure, and DigitalOcean.
                 </p>
                 <div class="hero-cta">
                     <a href="#projects" class="btn btn-primary">View Projects</a>
@@ -79,18 +77,14 @@
             <div class="about-content fade-in delay-100">
                 <div class="about-text">
                     <p>
-                        Hello! My name is Hussain and I enjoy building and managing robust infrastructure. My journey in
-                        tech started with a deep curiosity about how systems communicate, which naturally led me into
-                        the world of DevOps and Cloud Native engineering.
+                        Hello! My name is Hussain Gandhi. I am a DevOps engineer with 3+ years of experience
+                        building and operating cloud infrastructure for multi-tenant SaaS platforms across AWS, Google Cloud, Azure, and DigitalOcean.
                     </p>
                     <p>
-                        Currently, I am a DevOps Engineer at <strong>Improwised Technologies Pvt. Ltd.</strong>, where
-                        my focus is on optimizing deployments, managing Kubernetes clusters, and ensuring our systems
-                        are highly observable and resilient.
+                        Currently, I work as a DevOps Engineer focusing on production GKE node-pool isolation, database observability, standardizing multi-account EKS estates with Terragrunt, EventBridge release routing, and self-hosted CI runner architectures.
                     </p>
                     <p>
-                        When I'm not writing infrastructure as code, configuring CI/CD pipelines, or tuning monitoring
-                        dashboards, I enjoy exploring new CNCF projects and contributing to the tech community.
+                        I hold a Bachelor of Engineering in Computer Engineering (2019 – 2023) from <strong>V.V.P. Engineering College (GTU)</strong>. I take pride in owning migrations, infrastructure upgrades, and cost/lifecycle optimizations end to end, with a strong focus on post-incident reliability.
                     </p>
                 </div>
                 <div class="terminal-window">
@@ -101,9 +95,11 @@
                     </div>
                     <div class="terminal-body">
                         <p><span class="prompt">hgandhi@local:~$</span> whoami</p>
-                        <p class="output">Hussain Gandhi</p>
+                        <p class="output">Hussain Gandhi (DevOps Engineer)</p>
+                        <p><span class="prompt">hgandhi@local:~$</span> cat location.txt</p>
+                        <p class="output">Rajkot, Gujarat, India (Remote, IST)</p>
                         <p><span class="prompt">hgandhi@local:~$</span> cat current_focus.txt</p>
-                        <p class="output">Kubernetes, GitOps (FluxCD), and Prometheus/Grafana Stack.</p>
+                        <p class="output">Kubernetes (EKS/GKE/AKS), Terraform/Terragrunt, Flux CD &amp; Observability.</p>
                         <p><span class="prompt">hgandhi@local:~$</span> <span class="cursor-blink block"></span></p>
                     </div>
                 </div>
@@ -121,47 +117,74 @@
                     <div class="skill-icon"><i class="fa-solid fa-dharmachakra"></i></div>
                     <h3>Container Orchestration</h3>
                     <ul class="skill-list">
-                        <li>Kubernetes (K8s)</li>
-                        <li>EKS / GKE / AKS</li>
-                        <li>k3s / k3d</li>
-                        <li>Docker / Podman / Containerd</li>
-                        <li>GatewayAPI / Ingress</li>
+                        <li>Kubernetes (EKS, GKE, AKS, K3s)</li>
+                        <li>Docker &amp; Docker Buildx</li>
+                        <li>Helm &amp; Kustomize</li>
+                        <li>Node Pools, Taints &amp; Tolerations</li>
+                        <li>Pod Disruption Budgets &amp; Probes</li>
+                        <li>Affinity &amp; Anti-Affinity Rules</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category fade-in">
+                    <div class="skill-icon"><i class="fa-solid fa-code"></i></div>
+                    <h3>Infrastructure as Code</h3>
+                    <ul class="skill-list">
+                        <li>Terraform &amp; OpenTofu</li>
+                        <li>Terragrunt (for_each, root.hcl)</li>
+                        <li>Reusable Modules &amp; Remote State</li>
+                        <li>Pre-commit (fmt, yamllint, tflint)</li>
+                        <li>Conftest &amp; Policy as Code</li>
+                        <li>Gitleaks Secret Scanning</li>
                     </ul>
                 </div>
 
                 <div class="skill-category fade-in">
                     <div class="skill-icon"><i class="fa-solid fa-code-merge"></i></div>
-                    <h3>GitOps & IaC</h3>
+                    <h3>CI/CD &amp; GitOps</h3>
                     <ul class="skill-list">
-                        <li>FluxCD & ArgoCD</li>
-                        <li>Terraform / OpenTofu</li>
-                        <li>Terragrunt</li>
-                        <li>Helm</li>
-                        <li>CI/CD (GitHub Actions, CircleCI)</li>
+                        <li>Flux CD (CRD Migrations v1beta2 &gt; v1)</li>
+                        <li>GitHub Actions &amp; Workflows</li>
+                        <li>Actions Runner Controller (ARC)</li>
+                        <li>CircleCI &amp; Build Pipelines</li>
+                        <li>ECR, GHCR &amp; Artifact Registry</li>
+                        <li>Dependabot Automation</li>
                     </ul>
                 </div>
 
                 <div class="skill-category fade-in">
                     <div class="skill-icon"><i class="fa-solid fa-chart-line"></i></div>
-                    <h3>Observability</h3>
+                    <h3>Observability &amp; Reliability</h3>
                     <ul class="skill-list">
-                        <li>Prometheus</li>
-                        <li>Grafana / Loki</li>
-                        <li>Alertmanager</li>
-                        <li>ELK / EFK Stack</li>
-                        <li>Datadog</li>
+                        <li>Prometheus &amp; Alertmanager</li>
+                        <li>Grafana &amp; Loki</li>
+                        <li>Cloud Monitoring &amp; Query Insights</li>
+                        <li>Uptime Kuma Status Monitoring</li>
+                        <li>SLIs, SLOs &amp; Post-Incident Remediation</li>
                     </ul>
                 </div>
 
                 <div class="skill-category fade-in">
-                    <div class="skill-icon"><i class="fa-brands fa-linux"></i></div>
-                    <h3>OS & Environments</h3>
+                    <div class="skill-icon"><i class="fa-solid fa-cloud"></i></div>
+                    <h3>Cloud &amp; Networking</h3>
                     <ul class="skill-list">
-                        <li>Linux (Arch, Ubuntu, CentOS, Alpine)</li>
-                        <li>Bash / Python Scripting</li>
-                        <li>Networking (TCP/IP, DNS)</li>
-                        <li>Nginx / Traefik</li>
-                        <li>Cloud Platforms (AWS, GCP, Azure)</li>
+                        <li>AWS (EKS, VPC, EventBridge, IAM, S3, Route 53)</li>
+                        <li>Google Cloud (GKE, Cloud SQL, Storage)</li>
+                        <li>Azure (AKS, VNet, Blob Storage)</li>
+                        <li>DigitalOcean (K3s)</li>
+                        <li>VPC Design, Flow Logs &amp; Envoy Gateway</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category fade-in">
+                    <div class="skill-icon"><i class="fa-solid fa-shield-halved"></i></div>
+                    <h3>Security, Storage &amp; DBs</h3>
+                    <ul class="skill-list">
+                        <li>HashiCorp Vault &amp; SOPS (KMS)</li>
+                        <li>Kyverno &amp; Least Privilege IAM</li>
+                        <li>Velero &amp; Longhorn Recurring Backups</li>
+                        <li>Cloud SQL (PostgreSQL), MariaDB &amp; CockroachDB</li>
+                        <li>S3 Lifecycle Retention &amp; TTL Policies</li>
                     </ul>
                 </div>
 
@@ -180,36 +203,52 @@
                     <div class="timeline-content">
                         <div class="timeline-header">
                             <h3>DevOps Engineer</h3>
-                            <span class="timeline-date">2022 - Present</span>
+                            <span class="timeline-date">Aug 2023 - Present</span>
                         </div>
-                        <h4 class="company">Improwised Technologies Pvt. Ltd.</h4>
+                        <h4 class="company">Improwised Technologies Pvt. Ltd., Rajkot, Gujarat, India</h4>
                         <ul class="job-description">
-                            <li>Managing and executing complex cloud-to-on-prem migrations, ensuring zero data loss and
-                                minimal downtime.</li>
-                            <li>Syncing staging and production environments to maintain consistency across the
-                                deployment lifecycle.</li>
-                            <li>Optimizing Kubernetes node scaling and resource allocation to improve cost-efficiency
-                                and performance.</li>
-                            <li>Implementing robust monitoring and alerting systems using Prometheus, Alertmanager, and
-                                Grafana.</li>
-                            <li>Streamlining deployment workflows adopting GitOps methodologies using FluxCD.</li>
+                            <li>Designed production isolation on GKE: configured dedicated tainted node pools across three zones, pinned production namespaces, applied PDBs and anti-affinity, moved 40 staging workloads to spot capacity, and configured Kyverno PriorityClasses for eviction ordering.</li>
+                            <li>Built Cloud SQL observability from scratch: defined multi-instance alert policies for CPU (&gt;80%), connections (&gt;320), and disk throughput routed to Slack; enabled Query Insights and log_lock_waits for deep slow-query diagnosis.</li>
+                            <li>Led Flux CD upgrades from 2.7.5 to 2.9.5: migrated 4 CRDs from v1beta2 to v1, removed duplicate blocking namespaces, and resolved chart label collisions/CRD version skew to unblock Kyverno 3.9.1 and Actions Runner Controller 0.15.0.</li>
+                            <li>Standardized an 8-cluster multi-account AWS EKS estate across 6 environments with Terraform/Terragrunt; upgraded Terraform (1.9.7 to 1.12.2) and AWS provider (5.33 to 6.2), added path-filtered CI/CD workflows, and applied ECR lifecycle rules across 90 repositories.</li>
+                            <li>Replaced shared CD webhooks with decoupled ECR &gt; EventBridge &gt; deployment pipelines across 90 repositories, eliminating cross-service mis-triggers and introducing rate-limited, authenticated API targets.</li>
+                            <li>Migrated self-hosted CI runners to Actions Runner Controller (ARC) scale sets on spot node pools; eliminated a 6.2 GB checkout download with blobless and shallow fetches, and shrank custom runner images.</li>
+                            <li>Maintained organization custom GitHub Actions runner images (Ubuntu 24.04), consolidated layers, reduced cache footprints, and authored the migration to official GitHub runner images.</li>
+                            <li>Consolidated duplicated Cloud SQL Terraform into a single for_each instance map (+82/-329 lines), added pre-commit gates (fmt, yamllint, gitleaks, conftest), and reviewed 700+ infrastructure pull requests.</li>
+                            <li>Reduced cloud database cost and risk: rightsized Cloud SQL instances (4 vCPU/16 GB to 2 vCPU/8 GB), disabled unneeded HA, retired stale instances behind 30-day export retention, and added Artifact Registry TTL cleanups.</li>
+                            <li>Engineered multi-AZ Azure AKS environments with automated maintenance and backup storage; orchestrated full GCP &amp; AWS decommissions spanning 2 GKE clusters, Cloud SQL, KMS, DNS, and EKS.</li>
+                            <li>Upgraded HashiCorp Vault to 1.21.2, secured Alertmanager credentials into SOPS/KMS, configured Longhorn backup schedules for 31 stateful apps, and automated K3s control-plane upgrades with Rancher System Upgrade Controller.</li>
+                            <li>Delivered a two-day internal cloud computing workshop covering AWS fundamentals, IAM, storage, containers, and CI/CD, authoring the curriculum and slide deck.</li>
                         </ul>
                     </div>
                 </div>
 
-                <!-- Placeholder for future roles -->
                 <div class="timeline-item fade-in">
                     <div class="timeline-dot"></div>
                     <div class="timeline-content">
                         <div class="timeline-header">
-                            <h3>System Administrator / Junior DevOps</h3>
-                            <span class="timeline-date">2019 - 2022</span>
+                            <h3>DevOps Engineer Intern</h3>
+                            <span class="timeline-date">Jan 2023 - Jul 2023</span>
                         </div>
-                        <h4 class="company">Previous Company</h4>
+                        <h4 class="company">Improwised Technologies Pvt. Ltd., Rajkot, Gujarat, India</h4>
                         <ul class="job-description">
-                            <li>Managed Linux-based server infrastructure and routine maintenance.</li>
-                            <li>Automated repetitive tasks using Bash and Python scripts.</li>
-                            <li>Assisted in containerizing legacy applications using Docker.</li>
+                            <li>Built initial Flux CD GitOps foundations for K3s clusters, onboarding cert-manager, Prometheus, Vaultwarden, and Longhorn recurring backup jobs.</li>
+                            <li>Extended the shared polymorphic-app Helm chart with pod security contexts, custom dnsConfig, CronJob history limits, and ingress class support while fixing health-check templating edge cases.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item fade-in">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-header">
+                            <h3>B.E. Computer Engineering</h3>
+                            <span class="timeline-date">2019 - 2023</span>
+                        </div>
+                        <h4 class="company">V.V.P. Engineering College, Rajkot (Gujarat Technological University)</h4>
+                        <ul class="job-description">
+                            <li>Graduated with a Bachelor of Engineering in Computer Engineering.</li>
+                            <li>Core foundations: Operating Systems, Computer Networks, Distributed Computing, Cloud Infrastructure, and Software Engineering.</li>
                         </ul>
                     </div>
                 </div>
@@ -228,25 +267,21 @@
                 <div class="project-card fade-in">
                     <div class="project-content">
                         <div class="project-top">
-                            <i class="fa-regular fa-folder project-icon"></i>
+                            <i class="fa-solid fa-terminal project-icon"></i>
                             <div class="project-links">
-                                <a href="#" aria-label="GitHub Link"><i class="fa-brands fa-github"></i></a>
-                                <a href="#" aria-label="External Link"><i
-                                        class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                                <a href="https://github.com/HussainTechSavvy/clockify-quick-switch" target="_blank" rel="noopener noreferrer" aria-label="clockify-quick-switch GitHub Repository"><i class="fa-brands fa-github"></i></a>
                             </div>
                         </div>
-                        <h3 class="project-title">Beautifying Prometheus Slack Alerts</h3>
+                        <h3 class="project-title">clockify-quick-switch (Open Source)</h3>
                         <p class="project-desc">
-                            Redesigned and enhanced the default Prometheus Alertmanager notifications sent to Slack.
-                            Created custom Go templates to format alerts with richer context, clear color-coding (firing
-                            vs. resolved), and direct links to runbooks and Grafana dashboards, significantly reducing
-                            incident response time.
+                            Public Bash CLI utility for switching Clockify projects directly from the terminal. Built with cached project IDs, fuzzy interactive matching, pre-commit validation hooks, automated GitHub Actions CI, and Dependabot.
                         </p>
                         <ul class="project-tech">
-                            <li>Prometheus</li>
-                            <li>Alertmanager</li>
-                            <li>Go Templates</li>
-                            <li>Slack API</li>
+                            <li>Bash</li>
+                            <li>Linux CLI</li>
+                            <li>GitHub Actions</li>
+                            <li>Pre-commit</li>
+                            <li>Dependabot</li>
                         </ul>
                     </div>
                 </div>
@@ -255,23 +290,18 @@
                 <div class="project-card fade-in delay-100">
                     <div class="project-content">
                         <div class="project-top">
-                            <i class="fa-regular fa-folder project-icon"></i>
-                            <div class="project-links">
-                                <a href="#" aria-label="GitHub Link"><i class="fa-brands fa-github"></i></a>
-                            </div>
+                            <i class="fa-solid fa-dharmachakra project-icon"></i>
                         </div>
-                        <h3 class="project-title">K3s Local Testing Environments</h3>
+                        <h3 class="project-title">GKE Production Isolation &amp; Reliability</h3>
                         <p class="project-desc">
-                            Developed a standardized, reproducible local Kubernetes testing environment utilizing K3s
-                            and Docker (k3d). This allowed developers to spin up full-stack environments locally that
-                            mirrored production configurations, accelerating the testing and debugging phases of
-                            microservices.
+                            Designed multi-zone production node isolation on Google Kubernetes Engine. Configured dedicated tainted node pools, pod disruption budgets (PDBs), required anti-affinity, Kyverno PriorityClasses, and spot node migration for 40 staging workloads across 6 releases.
                         </p>
                         <ul class="project-tech">
-                            <li>K3s</li>
-                            <li>Docker</li>
-                            <li>Bash</li>
-                            <li>Make</li>
+                            <li>GKE</li>
+                            <li>Kubernetes</li>
+                            <li>Kyverno</li>
+                            <li>Helm</li>
+                            <li>Spot Instances</li>
                         </ul>
                     </div>
                 </div>
@@ -280,23 +310,38 @@
                 <div class="project-card fade-in delay-200">
                     <div class="project-content">
                         <div class="project-top">
-                            <i class="fa-regular fa-folder project-icon"></i>
-                            <div class="project-links">
-                                <a href="#" aria-label="GitHub Link"><i class="fa-brands fa-github"></i></a>
-                            </div>
+                            <i class="fa-solid fa-database project-icon"></i>
                         </div>
-                        <h3 class="project-title">FluxCD Customization Management</h3>
+                        <h3 class="project-title">Cloud SQL &amp; Database Observability</h3>
                         <p class="project-desc">
-                            Architected a scalable directory structure and Kustomization strategy for FluxCD. Managed
-                            multiple clusters (staging, UAT, production) from a single monorepo, utilizing HelmReleases
-                            and post-build variable substitutions to keep configurations DRY and strictly
-                            version-controlled.
+                            Built comprehensive Cloud SQL observability from scratch. Created alert policies for CPU (&gt;80%), connection spikes (&gt;320), and disk throughput routed to Slack; enabled Query Insights and log_lock_waits for deep slow-query diagnosis.
                         </p>
                         <ul class="project-tech">
-                            <li>FluxCD</li>
-                            <li>Kubernetes</li>
-                            <li>Kustomize</li>
-                            <li>Helm</li>
+                            <li>Cloud SQL</li>
+                            <li>PostgreSQL</li>
+                            <li>Prometheus</li>
+                            <li>Alertmanager</li>
+                            <li>Slack API</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card fade-in delay-100">
+                    <div class="project-content">
+                        <div class="project-top">
+                            <i class="fa-solid fa-diagram-project project-icon"></i>
+                        </div>
+                        <h3 class="project-title">Multi-Account EKS &amp; Terragrunt Estate</h3>
+                        <p class="project-desc">
+                            Standardized an 8-cluster multi-account AWS EKS estate across 6 environments with Terraform/Terragrunt. Replaced shared CD webhooks with decoupled ECR &gt; EventBridge pipelines across 90 repositories and migrated self-hosted CI runners to ARC scale sets.
+                        </p>
+                        <ul class="project-tech">
+                            <li>AWS EKS</li>
+                            <li>Terragrunt</li>
+                            <li>Terraform</li>
+                            <li>EventBridge</li>
+                            <li>ARC Runners</li>
                         </ul>
                     </div>
                 </div>
@@ -311,18 +356,33 @@
             <p class="mono-subtitle accent-text">05. What's Next?</p>
             <h2 class="contact-title accent-text">Get In Touch</h2>
             <p class="contact-desc">
-                Whether you have a question about infrastructure, want to discuss cloud native technologies, or just
-                want to say hi, my inbox is always open. I'll try my best to get back to you!
+                Whether you have questions about multi-cloud infrastructure, Kubernetes platforms, GitOps workflows, or want to discuss collaborating on platform engineering, my inbox is always open!
             </p>
+
+            <div class="contact-details">
+                <span class="contact-item">
+                    <i class="fa-solid fa-location-dot accent-text" aria-hidden="true"></i>
+                    Rajkot, Gujarat, India (Remote, IST)
+                </span>
+                <span class="contact-item">
+                    <i class="fa-solid fa-phone accent-text" aria-hidden="true"></i>
+                    <a href="tel:+919157859754">+91 91578 59754</a>
+                </span>
+                <span class="contact-item">
+                    <i class="fa-solid fa-envelope accent-text" aria-hidden="true"></i>
+                    <a href="mailto:gandhihussain515253@gmail.com">gandhihussain515253@gmail.com</a>
+                </span>
+            </div>
+
             <a href="mailto:gandhihussain515253@gmail.com" class="btn btn-primary btn-large">Say Hello <i
                     class="fa-regular fa-paper-plane"></i></a>
 
             <div class="social-links-large">
-                <a href="https://github.com/HussainTechSavvy" target="_blank" aria-label="GitHub"><i
+                <a href="https://github.com/HussainTechSavvy" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i
                         class="fa-brands fa-github"></i></a>
-                <a href="https://www.linkedin.com/in/hussain-gandhi/" target="_blank" aria-label="LinkedIn"><i
+                <a href="https://www.linkedin.com/in/hussain-gandhi/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i
                         class="fa-brands fa-linkedin-in"></i></a>
-                <a href="https://x.com/HussainGandhi53" target="_blank" aria-label="X (formerly Twitter)"><i
+                <a href="https://x.com/HussainGandhi53" target="_blank" rel="noopener noreferrer" aria-label="X (formerly Twitter)"><i
                         class="fa-brands fa-x-twitter"></i></a>
             </div>
         </div>
