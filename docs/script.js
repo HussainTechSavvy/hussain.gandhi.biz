@@ -2,115 +2,147 @@ document.addEventListener('DOMContentLoaded', () => {
 
     const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-    // --- Sticky Navbar Background on Scroll ---
+    // --- 1. Sticky Navbar Background on Scroll ---
     const navbar = document.getElementById('navbar');
-    window.addEventListener('scroll', () => {
-        if (window.scrollY > 50) {
-            navbar.classList.add('scrolled');
-        } else {
-            navbar.classList.remove('scrolled');
-        }
-    });
+    if (navbar) {
+        const handleScroll = () => {
+            if (window.scrollY > 40) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        };
 
-    // --- Mobile Hamburger Menu ---
+        window.addEventListener('scroll', handleScroll, { passive: true });
+        handleScroll(); // Initial check
+    }
+
+    // --- 2. Mobile Hamburger Menu ---
     const hamburger = document.querySelector('.hamburger');
     const navLinks = document.querySelector('.nav-links');
     const links = document.querySelectorAll('.nav-links li a');
 
-    hamburger.addEventListener('click', toggleMenu);
+    if (hamburger && navLinks) {
+        const toggleMenu = () => {
+            const isActive = navLinks.classList.toggle('active');
+            hamburger.setAttribute('aria-expanded', isActive ? 'true' : 'false');
+            const icon = hamburger.querySelector('i');
+            if (icon) {
+                if (isActive) {
+                    icon.classList.remove('fa-bars');
+                    icon.classList.add('fa-xmark');
+                } else {
+                    icon.classList.remove('fa-xmark');
+                    icon.classList.add('fa-bars');
+                }
+            }
+        };
 
-    hamburger.addEventListener('keydown', (e) => {
-        if (e.key === 'Enter' || e.key === ' ') {
-            e.preventDefault();
-            toggleMenu();
-        }
-    });
+        hamburger.addEventListener('click', toggleMenu);
 
-    function toggleMenu() {
-        navLinks.classList.toggle('active');
-        const icon = hamburger.querySelector('i');
-        if(navLinks.classList.contains('active')) {
-            icon.classList.remove('fa-bars');
-            icon.classList.add('fa-xmark');
-        } else {
-            icon.classList.remove('fa-xmark');
-            icon.classList.add('fa-bars');
-        }
+        hamburger.addEventListener('keydown', (e) => {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                toggleMenu();
+            }
+        });
+
+        // Close mobile menu when a nav link is clicked
+        links.forEach(link => {
+            link.addEventListener('click', () => {
+                if (navLinks.classList.contains('active')) {
+                    navLinks.classList.remove('active');
+                    hamburger.setAttribute('aria-expanded', 'false');
+                    const icon = hamburger.querySelector('i');
+                    if (icon) {
+                        icon.classList.remove('fa-xmark');
+                        icon.classList.add('fa-bars');
+                    }
+                }
+            });
+        });
     }
 
-    // Close mobile menu when a link is clicked
-    links.forEach(link => {
-        link.addEventListener('click', () => {
-            navLinks.classList.remove('active');
-            const icon = hamburger.querySelector('i');
-            icon.classList.remove('fa-xmark');
-            icon.classList.add('fa-bars');
-        });
-    });
-
-    // --- Smooth Scrolling for Anchor Links ---
+    // --- 3. Smooth Scrolling for Anchor Links ---
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
         anchor.addEventListener('click', function (e) {
-            e.preventDefault();
-            
             const targetId = this.getAttribute('href');
-            if(targetId === '#') return;
+            if (!targetId || targetId === '#') return;
 
             const targetElement = document.querySelector(targetId);
-            if(targetElement) {
-                // Offset for sticky header
-                const headerOffset = 72;
+            if (targetElement) {
+                e.preventDefault();
+                const headerOffset = 76;
                 const elementPosition = targetElement.getBoundingClientRect().top;
                 const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
-  
+
                 window.scrollTo({
                     top: offsetPosition,
-                    behavior: prefersReducedMotion ? "instant" : "smooth"
+                    behavior: prefersReducedMotion ? 'instant' : 'smooth'
                 });
+
+                // Update URL hash without jump
+                if (history.pushState) {
+                    history.pushState(null, null, targetId);
+                } else {
+                    location.hash = targetId;
+                }
             }
         });
     });
 
-    // --- Active Section Highlight on Scroll ---
+    // --- 4. Active Section Highlight on Scroll ---
     const sections = document.querySelectorAll('section, header');
     const navItems = document.querySelectorAll('.nav-links li a');
 
-    const observerOptions = {
-        root: null,
-        rootMargin: '-75px 0px -50% 0px',
-        threshold: 0.1
-    };
-
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                const id = entry.target.getAttribute('id');
-                navItems.forEach(item => {
-                    item.classList.remove('active');
-                    if (item.getAttribute('href') === `#${id}`) {
-                        item.classList.add('active');
+    if ('IntersectionObserver' in window && sections.length > 0) {
+        const navObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const id = entry.target.getAttribute('id');
+                    if (id) {
+                        navItems.forEach(item => {
+                            if (item.getAttribute('href') === `#${id}`) {
+                                item.classList.add('active');
+                            } else {
+                                item.classList.remove('active');
+                            }
+                        });
                     }
-                });
-            }
+                }
+            });
+        }, {
+            root: null,
+            rootMargin: '-75px 0px -50% 0px',
+            threshold: 0.1
         });
-    }, observerOptions);
 
-    sections.forEach(section => {
-        observer.observe(section);
-    });
+        sections.forEach(section => navObserver.observe(section));
+    }
 
-    // --- Scroll Animations (Fade-in on scroll) ---
+    // --- 5. Scroll Animations (Staggered Fade-Up) ---
     const fadeElements = document.querySelectorAll('.fade-in');
-    
-    const fadeObserver = new IntersectionObserver((entries, observer) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                entry.target.classList.add('visible');
-                observer.unobserve(entry.target); // Only animate once
-            }
-        });
-    }, { rootMargin: '0px 0px -50px 0px', threshold: 0.1 });
 
-    fadeElements.forEach(el => fadeObserver.observe(el));
+    if (prefersReducedMotion) {
+        // Immediately make everything visible without transition delays
+        fadeElements.forEach(el => el.classList.add('visible'));
+    } else if ('IntersectionObserver' in window) {
+        const fadeObserver = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target); // Animate once
+                }
+            });
+        }, {
+            rootMargin: '0px 0px -50px 0px',
+            threshold: 0.08
+        });
+
+        fadeElements.forEach(el => fadeObserver.observe(el));
+    } else {
+        // Fallback for older browsers
+        fadeElements.forEach(el => el.classList.add('visible'));
+    }
 
 });
