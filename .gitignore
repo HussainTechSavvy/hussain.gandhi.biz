@@ -12,3 +12,6 @@ hey
 *-report.json
 pagespeed_*.json
 *.log
+
+# Dev tooling
+node_modules/

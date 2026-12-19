@@ -1,427 +1,478 @@
 <!DOCTYPE html>
 <html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Hussain Gandhi — DevOps Engineer</title>
+    <meta name="description" content="Hussain Gandhi is a DevOps engineer with 3+ years building and operating cloud infrastructure on AWS, Google Cloud, Azure and DigitalOcean with Kubernetes, Terraform/Terragrunt, Flux CD and GitHub Actions.">
+    <link rel="canonical" href="https://hussain.gandhi.biz/">
+    <meta name="color-scheme" content="light dark">
+    <meta name="theme-color" content="#fbfbfa" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#0e0f11" media="(prefers-color-scheme: dark)">
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hussain Gandhi | DevOps Engineer</title>
-    <meta name="description"
-        content="Portfolio of Hussain Gandhi, DevOps Engineer with 3+ years building and operating cloud infrastructure across AWS, GCP, Azure, and DigitalOcean with Kubernetes, Terraform, Flux CD, and GitHub Actions.">
-    <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="favicon.svg">
-    <!-- Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
-    <!-- Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" media="print" onload="this.media='all'">
-    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"></noscript>
-    <!-- Custom CSS -->
+    <meta property="og:type" content="profile">
+    <meta property="og:url" content="https://hussain.gandhi.biz/">
+    <meta property="og:site_name" content="Hussain Gandhi">
+    <meta property="og:title" content="Hussain Gandhi — DevOps Engineer">
+    <meta property="og:description" content="DevOps engineer building and operating multi-cloud infrastructure for multi-tenant SaaS platforms: Kubernetes, Terraform/Terragrunt, Flux CD and observability.">
+    <meta property="og:image" content="https://hussain.gandhi.biz/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="Hussain Gandhi, DevOps Engineer — hussain.gandhi.biz">
+    <meta property="profile:first_name" content="Hussain">
+    <meta property="profile:last_name" content="Gandhi">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@HussainGandhi53">
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <link rel="preload" href="fonts/ibm-plex-sans-var.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="style.css">
-</head>
+    <script>document.documentElement.classList.add('js');</script>
+    <script src="script.js" defer></script>
 
-<body>
-    <a href="#about" class="skip-to-content">Skip to Content</a>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "url": "https://hussain.gandhi.biz/",
+        "mainEntity": {
+          "@type": "Person",
+          "name": "Hussain Gandhi",
+          "url": "https://hussain.gandhi.biz/",
+          "image": "https://hussain.gandhi.biz/profile.webp",
+          "jobTitle": "DevOps Engineer",
+          "email": "mailto:gandhihussain515253@gmail.com",
+          "worksFor": { "@type": "Organization", "name": "Improwised Technologies Pvt. Ltd." },
+          "alumniOf": { "@type": "CollegeOrUniversity", "name": "V.V.P. Engineering College" },
+          "address": { "@type": "PostalAddress", "addressLocality": "Rajkot", "addressRegion": "Gujarat", "addressCountry": "IN" },
+          "knowsAbout": ["Kubernetes", "Terraform", "Terragrunt", "Flux CD", "GitOps", "GitHub Actions", "Amazon Web Services", "Google Cloud", "Microsoft Azure", "Observability"],
+          "sameAs": [
+            "https://github.com/HussainTechSavvy",
+            "https://www.linkedin.com/in/hussain-gandhi/",
+            "https://x.com/HussainGandhi53"
+          ]
+        }
+      }
+    </script>
+  </head>
 
-    <!-- Sticky Navigation -->
-    <nav id="navbar">
-        <div class="nav-container">
-            <div class="logo">
-                <a href="#hero">&gt; hgandhi<span class="cursor-blink">_</span></a>
-            </div>
-            <ul class="nav-links">
-                <li><a href="#about">About</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact" class="btn-outline">Contact</a></li>
-            </ul>
-            <button class="hamburger" aria-label="Toggle navigation menu" type="button">
-                <i class="fa-solid fa-bars" aria-hidden="true"></i>
-            </button>
-        </div>
-    </nav>
+  <body>
+    <svg class="sprite" aria-hidden="true" focusable="false">
+      <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></symbol>
+      <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 1 1 0-4.125 2.062 2.062 0 0 1 0 4.125zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path fill="currentColor" d="M14.234 10.162 22.977 0h-2.072l-7.591 8.824L7.251 0H.258l9.168 13.343L.258 24H2.33l8.016-9.318L16.749 24h6.993zm-2.837 3.299-.929-1.329L3.076 1.56h3.182l5.965 8.532.929 1.329 7.754 11.09h-3.182z"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect x="2" y="4" width="20" height="16" rx="2"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="i-external" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+      <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+      <symbol id="i-arrow-up" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+    </svg>
 
-    <!-- Hero Section -->
-    <header id="hero" class="section hero">
-        <div class="container hero-container">
-            <div class="hero-content">
-                <p class="mono-subtitle">hussain.gandhi@your-help:~$ ./streamline-platform.sh</p>
-                <h1 class="hero-title">
-                    Hussain Gandhi<span class="cursor-blink">_</span>
-                </h1>
-                <h2 class="hero-subtitle">Building scalable multi-cloud infrastructure &amp; automating chaos.</h2>
-                <p class="hero-desc">
-                    DevOps engineer with 3+ years of experience building and operating cloud infrastructure for multi-tenant SaaS platforms.
-                    Specializing in Kubernetes, Terraform/Terragrunt, Flux CD GitOps, and end-to-end observability across AWS, GCP, Azure, and DigitalOcean.
-                </p>
-                <div class="hero-cta">
-                    <a href="#projects" class="btn btn-primary">
-                        View Projects <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
-                    </a>
-                    <a href="https://github.com/HussainTechSavvy/" target="_blank" rel="noopener noreferrer"
-                        class="btn btn-secondary">
-                        <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
-                    </a>
-                </div>
-            </div>
-        </div>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="brand" href="#hero">
+          <img class="brand__mark" src="favicon.svg" width="28" height="28" alt="">
+          <span>Hussain Gandhi</span>
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          <button class="site-nav__toggle" type="button" aria-expanded="false" aria-controls="site-nav-list">
+            <svg class="icon icon--menu" aria-hidden="true"><use href="#i-menu"/></svg>
+            <svg class="icon icon--close" aria-hidden="true"><use href="#i-close"/></svg>
+            <span class="site-nav__toggle-label">Menu</span>
+          </button>
+          <ul class="site-nav__list" id="site-nav-list">
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
     </header>
 
-    <!-- About Section (Bento Split) -->
-    <section id="about" class="section">
+    <main id="main" tabindex="-1">
+      <section id="hero" class="intro" aria-labelledby="intro-title">
         <div class="container">
-            <h2 class="section-title fade-in"><span class="accent-text">01.</span> About Me</h2>
-            <div class="bento-split fade-in delay-100">
-                <div class="bento-card about-card-text">
-                    <p>
-                        Hello! My name is Hussain Gandhi. I am a DevOps engineer with 3+ years of experience
-                        building and operating cloud infrastructure for multi-tenant SaaS platforms across AWS, Google Cloud, Azure, and DigitalOcean.
-                    </p>
-                    <p>
-                        Currently, I work as a DevOps Engineer focusing on production GKE node-pool isolation, database observability, standardizing multi-account EKS estates with Terragrunt, EventBridge release routing, and self-hosted CI runner architectures.
-                    </p>
-                    <p>
-                        I hold a Bachelor of Engineering in Computer Engineering (2019 – 2023) from <strong>V.V.P. Engineering College (GTU)</strong>. I take pride in owning migrations, infrastructure upgrades, and cost/lifecycle optimizations end to end, with a strong focus on post-incident reliability.
-                    </p>
-                </div>
-                <div class="bento-card">
-                    <div class="terminal-window">
-                        <div class="terminal-header">
-                            <span class="dot red"></span>
-                            <span class="dot yellow"></span>
-                            <span class="dot green"></span>
-                            <span class="terminal-title">bash — 80x24</span>
-                        </div>
-                        <div class="terminal-body">
-                            <p><span class="prompt">hgandhi@local:~$</span> whoami</p>
-                            <p class="output">Hussain Gandhi (DevOps Engineer)</p>
-                            <p><span class="prompt">hgandhi@local:~$</span> cat location.txt</p>
-                            <p class="output">Rajkot, Gujarat, India (Remote, IST)</p>
-                            <p><span class="prompt">hgandhi@local:~$</span> cat current_focus.txt</p>
-                            <p class="output">Kubernetes (EKS/GKE/AKS), Terraform/Terragrunt, Flux CD &amp; Observability.</p>
-                            <p><span class="prompt">hgandhi@local:~$</span> <span class="cursor-blink block"></span></p>
-                        </div>
-                    </div>
-                </div>
+          <div class="intro__grid">
+            <div class="intro__text">
+              <p class="eyebrow">DevOps Engineer · Rajkot, India · Remote (IST)</p>
+              <h1 id="intro-title" class="intro__title">Hussain Gandhi</h1>
+              <p class="intro__lede">
+                I build and operate multi-cloud infrastructure for multi-tenant SaaS platforms —
+                Kubernetes, Terraform/Terragrunt, Flux CD GitOps and end-to-end observability across
+                AWS, Google Cloud, Azure and DigitalOcean.
+              </p>
+              <div class="intro__actions">
+                <a class="button button--primary" href="#contact">Get in touch</a>
+                <a class="button" href="#projects">View projects</a>
+                <a class="button" href="https://github.com/HussainTechSavvy" rel="noopener">
+                  <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+                  GitHub
+                </a>
+              </div>
             </div>
-        </div>
-    </section>
+            <img class="intro__portrait" src="profile.webp" width="288" height="288"
+              srcset="profile-176.webp 176w, profile.webp 288w"
+              sizes="(width >= 56rem) 13rem, 5.5rem"
+              alt="Portrait of Hussain Gandhi" fetchpriority="high">
+          </div>
 
-    <!-- Skills Section (Asymmetric Bento Grid) -->
-    <section id="skills" class="section section--dotgrid">
-        <div class="container">
-            <h2 class="section-title fade-in"><span class="accent-text">02.</span> Technical Arsenal</h2>
-            <div class="bento-grid bento-grid--skills">
-
-                <!-- Hero Card 1: Container Orchestration -->
-                <div class="bento-card bento-card--hero fade-in">
-                    <div class="bento-card-header">
-                        <div class="bento-card-icon"><i class="fa-solid fa-dharmachakra" aria-hidden="true"></i></div>
-                        <h3 class="bento-card-title">Container Orchestration</h3>
-                        <span class="bento-card-badge">Core Focus</span>
-                    </div>
-                    <ul class="skill-list">
-                        <li>Kubernetes (EKS, GKE, AKS, K3s)</li>
-                        <li>Docker &amp; Docker Buildx</li>
-                        <li>Helm &amp; Kustomize</li>
-                        <li>Node Pools, Taints &amp; Tolerations</li>
-                        <li>Pod Disruption Budgets &amp; Probes</li>
-                        <li>Affinity &amp; Anti-Affinity Rules</li>
-                    </ul>
-                </div>
-
-                <!-- Hero Card 2: Infrastructure as Code -->
-                <div class="bento-card bento-card--hero fade-in delay-100">
-                    <div class="bento-card-header">
-                        <div class="bento-card-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></div>
-                        <h3 class="bento-card-title">Infrastructure as Code</h3>
-                        <span class="bento-card-badge">Core Focus</span>
-                    </div>
-                    <ul class="skill-list">
-                        <li>Terraform &amp; OpenTofu</li>
-                        <li>Terragrunt (for_each, root.hcl)</li>
-                        <li>Reusable Modules &amp; Remote State</li>
-                        <li>Pre-commit (fmt, yamllint, tflint)</li>
-                        <li>Conftest &amp; Policy as Code</li>
-                        <li>Gitleaks Secret Scanning</li>
-                    </ul>
-                </div>
-
-                <!-- Compact Card 1: CI/CD & GitOps -->
-                <div class="bento-card fade-in delay-200">
-                    <div class="bento-card-header">
-                        <div class="bento-card-icon"><i class="fa-solid fa-code-merge" aria-hidden="true"></i></div>
-                        <h3 class="bento-card-title">CI/CD &amp; GitOps</h3>
-                    </div>
-                    <ul class="skill-list">
-                        <li>Flux CD (CRD Migrations v1beta2 &gt; v1)</li>
-                        <li>GitHub Actions &amp; Workflows</li>
-                        <li>Actions Runner Controller (ARC)</li>
-                        <li>CircleCI &amp; Build Pipelines</li>
-                        <li>ECR, GHCR &amp; Artifact Registry</li>
-                        <li>Dependabot Automation</li>
-                    </ul>
-                </div>
-
-                <!-- Compact Card 2: Observability & Reliability -->
-                <div class="bento-card fade-in delay-200">
-                    <div class="bento-card-header">
-                        <div class="bento-card-icon"><i class="fa-solid fa-chart-line" aria-hidden="true"></i></div>
-                        <h3 class="bento-card-title">Observability</h3>
-                    </div>
-                    <ul class="skill-list">
-                        <li>Prometheus &amp; Alertmanager</li>
-                        <li>Grafana &amp; Loki</li>
-                        <li>Cloud Monitoring &amp; Query Insights</li>
-                        <li>Uptime Kuma Status Monitoring</li>
-                        <li>SLIs, SLOs &amp; Remediation</li>
-                    </ul>
-                </div>
-
-                <!-- Compact Card 3: Cloud & Networking -->
-                <div class="bento-card fade-in delay-300">
-                    <div class="bento-card-header">
-                        <div class="bento-card-icon"><i class="fa-solid fa-cloud" aria-hidden="true"></i></div>
-                        <h3 class="bento-card-title">Cloud Platforms</h3>
-                    </div>
-                    <ul class="skill-list">
-                        <li>AWS (EKS, VPC, EventBridge, IAM, S3, Route 53)</li>
-                        <li>Google Cloud (GKE, Cloud SQL, Storage)</li>
-                        <li>Azure (AKS, VNet, Blob Storage)</li>
-                        <li>DigitalOcean (K3s)</li>
-                        <li>VPC Design, Flow Logs &amp; Envoy Gateway</li>
-                    </ul>
-                </div>
-
-                <!-- Compact Card 4: Security, Storage & DBs -->
-                <div class="bento-card fade-in delay-300">
-                    <div class="bento-card-header">
-                        <div class="bento-card-icon"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></div>
-                        <h3 class="bento-card-title">Security &amp; Storage</h3>
-                    </div>
-                    <ul class="skill-list">
-                        <li>HashiCorp Vault &amp; SOPS (KMS)</li>
-                        <li>Kyverno &amp; Least Privilege IAM</li>
-                        <li>Velero &amp; Longhorn Backups</li>
-                        <li>Cloud SQL (PostgreSQL), MariaDB &amp; CockroachDB</li>
-                        <li>S3 Lifecycle Retention &amp; TTL Policies</li>
-                    </ul>
-                </div>
-
+          <dl class="stats">
+            <div class="stats__item">
+              <dt>years building and operating cloud infrastructure</dt>
+              <dd>3+</dd>
             </div>
-        </div>
-    </section>
-
-    <!-- Experience Section (Clean Card-Based Layout) -->
-    <section id="experience" class="section">
-        <div class="container">
-            <h2 class="section-title fade-in"><span class="accent-text">03.</span> Experience</h2>
-            <div class="experience-cards">
-
-                <!-- Experience 1: DevOps Engineer -->
-                <div class="bento-card experience-card fade-in">
-                    <div class="experience-card-header">
-                        <div class="experience-role-group">
-                            <h3>DevOps Engineer</h3>
-                            <h4 class="company">Improwised Technologies Pvt. Ltd., Rajkot, Gujarat, India</h4>
-                        </div>
-                        <span class="experience-date-badge">Aug 2023 — Present</span>
-                    </div>
-                    <ul class="job-description">
-                        <li>Designed production isolation on GKE: configured dedicated tainted node pools across three zones, pinned production namespaces, applied PDBs and anti-affinity, moved 40 staging workloads to spot capacity, and configured Kyverno PriorityClasses for eviction ordering.</li>
-                        <li>Built Cloud SQL observability from scratch: defined multi-instance alert policies for CPU (&gt;80%), connections (&gt;320), and disk throughput routed to Slack; enabled Query Insights and log_lock_waits for deep slow-query diagnosis.</li>
-                        <li>Led Flux CD upgrades from 2.7.5 to 2.9.5: migrated 4 CRDs from v1beta2 to v1, removed duplicate blocking namespaces, and resolved chart label collisions/CRD version skew to unblock Kyverno 3.9.1 and Actions Runner Controller 0.15.0.</li>
-                        <li>Standardized an 8-cluster multi-account AWS EKS estate across 6 environments with Terraform/Terragrunt; upgraded Terraform (1.9.7 to 1.12.2) and AWS provider (5.33 to 6.2), added path-filtered CI/CD workflows, and applied ECR lifecycle rules across 90 repositories.</li>
-                        <li>Replaced shared CD webhooks with decoupled ECR &gt; EventBridge &gt; deployment pipelines across 90 repositories, eliminating cross-service mis-triggers and introducing rate-limited, authenticated API targets.</li>
-                        <li>Migrated self-hosted CI runners to Actions Runner Controller (ARC) scale sets on spot node pools; eliminated a 6.2 GB checkout download with blobless and shallow fetches, and shrank custom runner images.</li>
-                        <li>Maintained organization custom GitHub Actions runner images (Ubuntu 24.04), consolidated layers, reduced cache footprints, and authored the migration to official GitHub runner images.</li>
-                        <li>Consolidated duplicated Cloud SQL Terraform into a single for_each instance map (+82/-329 lines), added pre-commit gates (fmt, yamllint, gitleaks, conftest), and reviewed 700+ infrastructure pull requests.</li>
-                        <li>Reduced cloud database cost and risk: rightsized Cloud SQL instances (4 vCPU/16 GB to 2 vCPU/8 GB), disabled unneeded HA, retired stale instances behind 30-day export retention, and added Artifact Registry TTL cleanups.</li>
-                        <li>Engineered multi-AZ Azure AKS environments with automated maintenance and backup storage; orchestrated full GCP &amp; AWS decommissions spanning 2 GKE clusters, Cloud SQL, KMS, DNS, and EKS.</li>
-                        <li>Upgraded HashiCorp Vault to 1.21.2, secured Alertmanager credentials into SOPS/KMS, configured Longhorn backup schedules for 31 stateful apps, and automated K3s control-plane upgrades with Rancher System Upgrade Controller.</li>
-                        <li>Delivered a two-day internal cloud computing workshop covering AWS fundamentals, IAM, storage, containers, and CI/CD, authoring the curriculum and slide deck.</li>
-                    </ul>
-                </div>
-
-                <!-- Experience 2: DevOps Intern -->
-                <div class="bento-card experience-card fade-in delay-100">
-                    <div class="experience-card-header">
-                        <div class="experience-role-group">
-                            <h3>DevOps Engineer Intern</h3>
-                            <h4 class="company">Improwised Technologies Pvt. Ltd., Rajkot, Gujarat, India</h4>
-                        </div>
-                        <span class="experience-date-badge">Jan 2023 — Jul 2023</span>
-                    </div>
-                    <ul class="job-description">
-                        <li>Built initial Flux CD GitOps foundations for K3s clusters, onboarding cert-manager, Prometheus, Vaultwarden, and Longhorn recurring backup jobs.</li>
-                        <li>Extended the shared polymorphic-app Helm chart with pod security contexts, custom dnsConfig, CronJob history limits, and ingress class support while fixing health-check templating edge cases.</li>
-                    </ul>
-                </div>
-
-                <!-- Experience 3: Education -->
-                <div class="bento-card experience-card fade-in delay-200">
-                    <div class="experience-card-header">
-                        <div class="experience-role-group">
-                            <h3>B.E. Computer Engineering</h3>
-                            <h4 class="company">V.V.P. Engineering College, Rajkot (Gujarat Technological University)</h4>
-                        </div>
-                        <span class="experience-date-badge">2019 — 2023</span>
-                    </div>
-                    <ul class="job-description">
-                        <li>Graduated with a Bachelor of Engineering in Computer Engineering.</li>
-                        <li>Core foundations: Operating Systems, Computer Networks, Distributed Computing, Cloud Infrastructure, and Software Engineering.</li>
-                    </ul>
-                </div>
-
+            <div class="stats__item">
+              <dt>AWS EKS clusters standardized across 6 environments</dt>
+              <dd>8</dd>
             </div>
-        </div>
-    </section>
-
-    <!-- Projects Section (Asymmetric Bento Grid) -->
-    <section id="projects" class="section section--dotgrid">
-        <div class="container">
-            <h2 class="section-title fade-in"><span class="accent-text">04.</span> Projects</h2>
-            <div class="bento-grid bento-grid--projects">
-
-                <!-- Featured Project: clockify-quick-switch -->
-                <div class="bento-card bento-card--featured fade-in">
-                    <div>
-                        <div class="project-top">
-                            <i class="fa-solid fa-terminal project-icon" aria-hidden="true"></i>
-                            <div class="project-links">
-                                <a href="https://github.com/HussainTechSavvy/clockify-quick-switch" target="_blank"
-                                    rel="noopener noreferrer" aria-label="clockify-quick-switch GitHub Repository">
-                                    <i class="fa-brands fa-github" aria-hidden="true"></i>
-                                </a>
-                            </div>
-                        </div>
-                        <h3 class="project-title">clockify-quick-switch (Open Source)</h3>
-                        <p class="project-desc">
-                            Public Bash CLI utility for switching Clockify projects directly from the terminal. Built with cached project IDs, fuzzy interactive matching, pre-commit validation hooks, automated GitHub Actions CI, and Dependabot.
-                        </p>
-                    </div>
-                    <ul class="project-tech">
-                        <li>Bash</li>
-                        <li>Linux CLI</li>
-                        <li>GitHub Actions</li>
-                        <li>Pre-commit</li>
-                        <li>Dependabot</li>
-                    </ul>
-                </div>
-
-                <!-- Project 2: GKE Production Isolation -->
-                <div class="bento-card fade-in delay-100">
-                    <div class="project-top">
-                        <i class="fa-solid fa-dharmachakra project-icon" aria-hidden="true"></i>
-                    </div>
-                    <h3 class="project-title">GKE Production Isolation &amp; Reliability</h3>
-                    <p class="project-desc">
-                        Designed multi-zone production node isolation on Google Kubernetes Engine. Configured dedicated tainted node pools, pod disruption budgets (PDBs), required anti-affinity, Kyverno PriorityClasses, and spot node migration for 40 staging workloads across 6 releases.
-                    </p>
-                    <ul class="project-tech">
-                        <li>GKE</li>
-                        <li>Kubernetes</li>
-                        <li>Kyverno</li>
-                        <li>Helm</li>
-                        <li>Spot Instances</li>
-                    </ul>
-                </div>
-
-                <!-- Project 3: Cloud SQL Observability -->
-                <div class="bento-card fade-in delay-200">
-                    <div class="project-top">
-                        <i class="fa-solid fa-database project-icon" aria-hidden="true"></i>
-                    </div>
-                    <h3 class="project-title">Cloud SQL &amp; Database Observability</h3>
-                    <p class="project-desc">
-                        Built comprehensive Cloud SQL observability from scratch. Created alert policies for CPU (&gt;80%), connection spikes (&gt;320), and disk throughput routed to Slack; enabled Query Insights and log_lock_waits for deep slow-query diagnosis.
-                    </p>
-                    <ul class="project-tech">
-                        <li>Cloud SQL</li>
-                        <li>PostgreSQL</li>
-                        <li>Prometheus</li>
-                        <li>Alertmanager</li>
-                        <li>Slack API</li>
-                    </ul>
-                </div>
-
-                <!-- Project 4: Multi-Account EKS Estate (Fullwidth row) -->
-                <div class="bento-card bento-card--fullwidth fade-in delay-300">
-                    <div class="project-top">
-                        <i class="fa-solid fa-diagram-project project-icon" aria-hidden="true"></i>
-                    </div>
-                    <h3 class="project-title">Multi-Account EKS &amp; Terragrunt Estate</h3>
-                    <p class="project-desc">
-                        Standardized an 8-cluster multi-account AWS EKS estate across 6 environments with Terraform/Terragrunt. Replaced shared CD webhooks with decoupled ECR &gt; EventBridge pipelines across 90 repositories and migrated self-hosted CI runners to ARC scale sets.
-                    </p>
-                    <ul class="project-tech">
-                        <li>AWS EKS</li>
-                        <li>Terragrunt</li>
-                        <li>Terraform</li>
-                        <li>EventBridge</li>
-                        <li>ARC Runners</li>
-                    </ul>
-                </div>
-
+            <div class="stats__item">
+              <dt>repositories moved to event-driven ECR → EventBridge deploys</dt>
+              <dd>90</dd>
             </div>
+            <div class="stats__item">
+              <dt>infrastructure pull requests reviewed</dt>
+              <dd>700+</dd>
+            </div>
+          </dl>
         </div>
-    </section>
+      </section>
 
-    <!-- Contact Section (Minimal Centered CTA) -->
-    <section id="contact" class="section">
-        <div class="container contact-container fade-in">
-            <p class="mono-subtitle">05. What's Next?</p>
-            <h2 class="contact-title">Get In Touch</h2>
-            <p class="contact-desc">
-                Whether you have questions about multi-cloud infrastructure, Kubernetes platforms, GitOps workflows, or want to discuss collaborating on platform engineering, my inbox is always open!
+      <section id="about" class="section" aria-labelledby="about-title">
+        <div class="container section__grid">
+          <h2 id="about-title" class="section__title">About</h2>
+          <div class="section__body">
+            <div class="prose">
+              <p>
+                I’m a DevOps engineer with 3+ years of experience building and operating cloud
+                infrastructure for multi-tenant SaaS platforms across AWS, Google Cloud, Azure and
+                DigitalOcean.
+              </p>
+              <p>
+                My current work spans production GKE node-pool isolation, database observability,
+                standardizing multi-account EKS estates with Terragrunt, EventBridge release routing
+                and self-hosted CI runner architectures.
+              </p>
+              <p>
+                I take pride in owning migrations, infrastructure upgrades and cost and lifecycle
+                optimizations end to end, with a strong focus on post-incident reliability.
+              </p>
+            </div>
+            <dl class="facts">
+              <div class="facts__row">
+                <dt>Currently</dt>
+                <dd>DevOps Engineer at Improwised Technologies</dd>
+              </div>
+              <div class="facts__row">
+                <dt>Location</dt>
+                <dd>Rajkot, Gujarat, India · Remote (IST)</dd>
+              </div>
+              <div class="facts__row">
+                <dt>Focus</dt>
+                <dd>Kubernetes (EKS, GKE, AKS), Terraform/Terragrunt, Flux CD and observability</dd>
+              </div>
+              <div class="facts__row">
+                <dt>Education</dt>
+                <dd>B.E. Computer Engineering, V.V.P. Engineering College (GTU)</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" class="section" aria-labelledby="skills-title">
+        <div class="container section__grid">
+          <h2 id="skills-title" class="section__title">Skills</h2>
+          <div class="section__body">
+            <div class="skills">
+              <section class="skill-group" aria-labelledby="skill-orchestration">
+                <h3 id="skill-orchestration" class="skill-group__title">Container orchestration <span class="tag tag--accent">Core focus</span></h3>
+                <ul class="skill-group__list">
+                  <li>Kubernetes (EKS, GKE, AKS, K3s)</li>
+                  <li>Docker &amp; Docker Buildx</li>
+                  <li>Helm &amp; Kustomize</li>
+                  <li>Node pools, taints &amp; tolerations</li>
+                  <li>Pod Disruption Budgets &amp; probes</li>
+                  <li>Affinity &amp; anti-affinity rules</li>
+                </ul>
+              </section>
+              <section class="skill-group" aria-labelledby="skill-iac">
+                <h3 id="skill-iac" class="skill-group__title">Infrastructure as code <span class="tag tag--accent">Core focus</span></h3>
+                <ul class="skill-group__list">
+                  <li>Terraform &amp; OpenTofu</li>
+                  <li>Terragrunt (for_each, root.hcl)</li>
+                  <li>Reusable modules &amp; remote state</li>
+                  <li>Pre-commit (fmt, yamllint, tflint)</li>
+                  <li>Conftest &amp; policy as code</li>
+                  <li>Gitleaks secret scanning</li>
+                </ul>
+              </section>
+              <section class="skill-group" aria-labelledby="skill-cicd">
+                <h3 id="skill-cicd" class="skill-group__title">CI/CD &amp; GitOps</h3>
+                <ul class="skill-group__list">
+                  <li>Flux CD (CRD migrations v1beta2 → v1)</li>
+                  <li>GitHub Actions &amp; workflows</li>
+                  <li>Actions Runner Controller (ARC)</li>
+                  <li>CircleCI &amp; build pipelines</li>
+                  <li>ECR, GHCR &amp; Artifact Registry</li>
+                  <li>Dependabot automation</li>
+                </ul>
+              </section>
+              <section class="skill-group" aria-labelledby="skill-observability">
+                <h3 id="skill-observability" class="skill-group__title">Observability</h3>
+                <ul class="skill-group__list">
+                  <li>Prometheus &amp; Alertmanager</li>
+                  <li>Grafana &amp; Loki</li>
+                  <li>Cloud Monitoring &amp; Query Insights</li>
+                  <li>Uptime Kuma status monitoring</li>
+                  <li>SLIs, SLOs &amp; remediation</li>
+                </ul>
+              </section>
+              <section class="skill-group" aria-labelledby="skill-cloud">
+                <h3 id="skill-cloud" class="skill-group__title">Cloud platforms</h3>
+                <ul class="skill-group__list">
+                  <li>AWS (EKS, VPC, EventBridge, IAM, S3, Route 53)</li>
+                  <li>Google Cloud (GKE, Cloud SQL, Storage)</li>
+                  <li>Azure (AKS, VNet, Blob Storage)</li>
+                  <li>DigitalOcean (K3s)</li>
+                  <li>VPC design, flow logs &amp; Envoy Gateway</li>
+                </ul>
+              </section>
+              <section class="skill-group" aria-labelledby="skill-security">
+                <h3 id="skill-security" class="skill-group__title">Security &amp; storage</h3>
+                <ul class="skill-group__list">
+                  <li>HashiCorp Vault &amp; SOPS (KMS)</li>
+                  <li>Kyverno &amp; least-privilege IAM</li>
+                  <li>Velero &amp; Longhorn backups</li>
+                  <li>Cloud SQL (PostgreSQL), MariaDB &amp; CockroachDB</li>
+                  <li>S3 lifecycle retention &amp; TTL policies</li>
+                </ul>
+              </section>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section" aria-labelledby="experience-title">
+        <div class="container section__grid">
+          <h2 id="experience-title" class="section__title">Experience</h2>
+          <div class="section__body">
+            <ol class="timeline">
+              <li class="role">
+                <p class="role__dates"><time datetime="2023-08">Aug 2023</time> – Present</p>
+                <div class="role__body">
+                  <h3 class="role__title">DevOps Engineer</h3>
+                  <p class="role__org">Improwised Technologies Pvt. Ltd. · Rajkot, Gujarat, India</p>
+                  <ul class="bullets">
+                    <li>Designed production isolation on GKE: configured dedicated tainted node pools across three zones, pinned production namespaces, applied PDBs and anti-affinity, moved 40 staging workloads to spot capacity, and configured Kyverno PriorityClasses for eviction ordering.</li>
+                    <li>Built Cloud SQL observability from scratch: defined multi-instance alert policies for CPU (&gt;80%), connections (&gt;320), and disk throughput routed to Slack; enabled Query Insights and log_lock_waits for deep slow-query diagnosis.</li>
+                    <li>Led Flux CD upgrades from 2.7.5 to 2.9.5: migrated 4 CRDs from v1beta2 to v1, removed duplicate blocking namespaces, and resolved chart label collisions/CRD version skew to unblock Kyverno 3.9.1 and Actions Runner Controller 0.15.0.</li>
+                    <li>Standardized an 8-cluster multi-account AWS EKS estate across 6 environments with Terraform/Terragrunt; upgraded Terraform (1.9.7 to 1.12.2) and AWS provider (5.33 to 6.2), added path-filtered CI/CD workflows, and applied ECR lifecycle rules across 90 repositories.</li>
+                    <li>Replaced shared CD webhooks with decoupled ECR → EventBridge → deployment pipelines across 90 repositories, eliminating cross-service mis-triggers and introducing rate-limited, authenticated API targets.</li>
+                    <li>Migrated self-hosted CI runners to Actions Runner Controller (ARC) scale sets on spot node pools; eliminated a 6.2 GB checkout download with blobless and shallow fetches, and shrank custom runner images.</li>
+                    <li>Maintained organization custom GitHub Actions runner images (Ubuntu 24.04), consolidated layers, reduced cache footprints, and authored the migration to official GitHub runner images.</li>
+                    <li>Consolidated duplicated Cloud SQL Terraform into a single for_each instance map (+82/−329 lines), added pre-commit gates (fmt, yamllint, gitleaks, conftest), and reviewed 700+ infrastructure pull requests.</li>
+                    <li>Reduced cloud database cost and risk: rightsized Cloud SQL instances (4 vCPU/16 GB to 2 vCPU/8 GB), disabled unneeded HA, retired stale instances behind 30-day export retention, and added Artifact Registry TTL cleanups.</li>
+                    <li>Engineered multi-AZ Azure AKS environments with automated maintenance and backup storage; orchestrated full GCP and AWS decommissions spanning 2 GKE clusters, Cloud SQL, KMS, DNS, and EKS.</li>
+                    <li>Upgraded HashiCorp Vault to 1.21.2, secured Alertmanager credentials into SOPS/KMS, configured Longhorn backup schedules for 31 stateful apps, and automated K3s control-plane upgrades with Rancher System Upgrade Controller.</li>
+                    <li>Delivered a two-day internal cloud computing workshop covering AWS fundamentals, IAM, storage, containers, and CI/CD, authoring the curriculum and slide deck.</li>
+                  </ul>
+                </div>
+              </li>
+              <li class="role">
+                <p class="role__dates"><time datetime="2023-01">Jan 2023</time> – <time datetime="2023-07">Jul 2023</time></p>
+                <div class="role__body">
+                  <h3 class="role__title">DevOps Engineer Intern</h3>
+                  <p class="role__org">Improwised Technologies Pvt. Ltd. · Rajkot, Gujarat, India</p>
+                  <ul class="bullets">
+                    <li>Built initial Flux CD GitOps foundations for K3s clusters, onboarding cert-manager, Prometheus, Vaultwarden, and Longhorn recurring backup jobs.</li>
+                    <li>Extended the shared polymorphic-app Helm chart with pod security contexts, custom dnsConfig, CronJob history limits, and ingress class support while fixing health-check templating edge cases.</li>
+                  </ul>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section id="education" class="section" aria-labelledby="education-title">
+        <div class="container section__grid">
+          <h2 id="education-title" class="section__title">Education</h2>
+          <div class="section__body">
+            <ol class="timeline">
+              <li class="role">
+                <p class="role__dates"><time datetime="2019">2019</time> – <time datetime="2023">2023</time></p>
+                <div class="role__body">
+                  <h3 class="role__title">B.E. Computer Engineering</h3>
+                  <p class="role__org">V.V.P. Engineering College, Rajkot · Gujarat Technological University</p>
+                  <p class="role__note">
+                    Core foundations: operating systems, computer networks, distributed computing,
+                    cloud infrastructure and software engineering.
+                  </p>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <div class="container section__grid">
+          <h2 id="projects-title" class="section__title">Projects</h2>
+          <div class="section__body">
+            <div class="projects">
+              <article class="project">
+                <p class="project__kind">Open source</p>
+                <h3 class="project__title">
+                  <a class="project__link" href="https://github.com/HussainTechSavvy/clockify-quick-switch" rel="noopener">
+                    clockify-quick-switch
+                    <svg class="icon icon--sm" aria-hidden="true"><use href="#i-external"/></svg>
+                  </a>
+                </h3>
+                <p class="project__desc">
+                  A Bash CLI for switching Clockify projects directly from the terminal, with cached
+                  project IDs, fuzzy interactive matching, pre-commit validation hooks, GitHub Actions
+                  CI and Dependabot.
+                </p>
+                <ul class="tags" aria-label="Technologies">
+                  <li class="tag">Bash</li>
+                  <li class="tag">Linux CLI</li>
+                  <li class="tag">GitHub Actions</li>
+                  <li class="tag">Pre-commit</li>
+                  <li class="tag">Dependabot</li>
+                </ul>
+              </article>
+              <article class="project">
+                <p class="project__kind">Professional work</p>
+                <h3 class="project__title">GKE production isolation &amp; reliability</h3>
+                <p class="project__desc">
+                  Multi-zone production node isolation on Google Kubernetes Engine: dedicated tainted
+                  node pools, Pod Disruption Budgets, required anti-affinity, Kyverno PriorityClasses,
+                  and spot-node migration for 40 staging workloads across 6 releases.
+                </p>
+                <ul class="tags" aria-label="Technologies">
+                  <li class="tag">GKE</li>
+                  <li class="tag">Kubernetes</li>
+                  <li class="tag">Kyverno</li>
+                  <li class="tag">Helm</li>
+                  <li class="tag">Spot instances</li>
+                </ul>
+              </article>
+              <article class="project">
+                <p class="project__kind">Professional work</p>
+                <h3 class="project__title">Cloud SQL &amp; database observability</h3>
+                <p class="project__desc">
+                  Cloud SQL observability built from scratch: alert policies for CPU (&gt;80%),
+                  connection spikes (&gt;320) and disk throughput routed to Slack, with Query Insights
+                  and log_lock_waits enabled for deep slow-query diagnosis.
+                </p>
+                <ul class="tags" aria-label="Technologies">
+                  <li class="tag">Cloud SQL</li>
+                  <li class="tag">PostgreSQL</li>
+                  <li class="tag">Prometheus</li>
+                  <li class="tag">Alertmanager</li>
+                  <li class="tag">Slack API</li>
+                </ul>
+              </article>
+              <article class="project">
+                <p class="project__kind">Professional work</p>
+                <h3 class="project__title">Multi-account EKS &amp; Terragrunt estate</h3>
+                <p class="project__desc">
+                  An 8-cluster, multi-account AWS EKS estate standardized across 6 environments with
+                  Terraform/Terragrunt. Shared CD webhooks replaced by decoupled ECR → EventBridge
+                  pipelines across 90 repositories, and self-hosted CI runners moved to ARC scale sets.
+                </p>
+                <ul class="tags" aria-label="Technologies">
+                  <li class="tag">AWS EKS</li>
+                  <li class="tag">Terragrunt</li>
+                  <li class="tag">Terraform</li>
+                  <li class="tag">EventBridge</li>
+                  <li class="tag">ARC runners</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section section--contact" aria-labelledby="contact-title">
+        <div class="container section__grid">
+          <h2 id="contact-title" class="section__title">Contact</h2>
+          <div class="section__body">
+            <p class="contact__lede">
+              Questions about multi-cloud infrastructure, Kubernetes platforms or GitOps workflows,
+              or want to collaborate on platform engineering? I’d be glad to hear from you.
             </p>
-
-            <div class="contact-details">
-                <span class="contact-item">
-                    <i class="fa-solid fa-location-dot accent-text" aria-hidden="true"></i>
-                    Rajkot, Gujarat, India (Remote, IST)
-                </span>
-                <span class="contact-item">
-                    <i class="fa-solid fa-phone accent-text" aria-hidden="true"></i>
-                    <a href="tel:+919157859754">+91 91578 59754</a>
-                </span>
-                <span class="contact-item">
-                    <i class="fa-solid fa-envelope accent-text" aria-hidden="true"></i>
-                    <a href="mailto:gandhihussain515253@gmail.com">gandhihussain515253@gmail.com</a>
-                </span>
+            <div class="contact__primary">
+              <a class="button button--primary button--lg" href="mailto:gandhihussain515253@gmail.com">
+                <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+                Email me
+              </a>
+              <button class="button button--lg copy-button" type="button"
+                data-copy="gandhihussain515253@gmail.com" hidden>
+                <svg class="icon copy-button__idle" aria-hidden="true"><use href="#i-copy"/></svg>
+                <svg class="icon copy-button__done" aria-hidden="true"><use href="#i-check"/></svg>
+                <span class="copy-button__label">Copy email address</span>
+              </button>
+              <p class="copy-status" role="status"></p>
             </div>
-
-            <a href="mailto:gandhihussain515253@gmail.com" class="btn btn-primary btn-large">
-                Say Hello <i class="fa-regular fa-paper-plane" aria-hidden="true"></i>
-            </a>
-
-            <div class="social-links-large">
-                <a href="https://github.com/HussainTechSavvy" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
-                    <i class="fa-brands fa-github" aria-hidden="true"></i>
-                </a>
-                <a href="https://www.linkedin.com/in/hussain-gandhi/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
-                    <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i>
-                </a>
-                <a href="https://x.com/HussainGandhi53" target="_blank" rel="noopener noreferrer" aria-label="X (formerly Twitter)">
-                    <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
-                </a>
-            </div>
+            <ul class="channels">
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>
+                <span class="channels__label">Email</span>
+                <a href="mailto:gandhihussain515253@gmail.com">gandhihussain515253@gmail.com</a>
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-phone"/></svg>
+                <span class="channels__label">Phone</span>
+                <a href="tel:+919157859754">+91&nbsp;91578&nbsp;59754</a>
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg>
+                <span class="channels__label">LinkedIn</span>
+                <a href="https://www.linkedin.com/in/hussain-gandhi/" rel="noopener me">in/hussain-gandhi</a>
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>
+                <span class="channels__label">GitHub</span>
+                <a href="https://github.com/HussainTechSavvy" rel="noopener me">HussainTechSavvy</a>
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-x"/></svg>
+                <span class="channels__label">X</span>
+                <a href="https://x.com/HussainGandhi53" rel="noopener me">@HussainGandhi53</a>
+              </li>
+              <li>
+                <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+                <span class="channels__label">Location</span>
+                <span>Rajkot, Gujarat, India · Remote (IST)</span>
+              </li>
+            </ul>
+          </div>
         </div>
-    </section>
+      </section>
+    </main>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <p>Built with <span class="accent-text">&lt;/&gt;</span> by Hussain Gandhi</p>
-            <p class="mono-text small-text">© 2026 Hussain Gandhi. All rights reserved.</p>
-        </div>
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <p>© <span data-current-year>2026</span> Hussain Gandhi</p>
+        <p class="site-footer__links">
+          <a href="https://github.com/HussainTechSavvy/hussain.gandhi.biz" rel="noopener">Source</a>
+          <span aria-hidden="true">·</span>
+          <a href="#hero">
+            Back to top
+            <svg class="icon icon--sm" aria-hidden="true"><use href="#i-arrow-up"/></svg>
+          </a>
+        </p>
+      </div>
     </footer>
-
-    <!-- Scripts -->
-    <script src="script.js"></script>
-</body>
-
+  </body>
 </html>
