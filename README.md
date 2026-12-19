@@ -1,105 +1,109 @@
 <div align="center">
 
-<img src="docs/favicon.svg" alt="" align="center" height="64" />
+<img src="docs/favicon.svg" alt="" height="64">
 
 # hussain.gandhi.biz
 
-*Personal portfolio of Hussain Gandhi — DevOps Engineer specializing in Kubernetes, GitOps, and Observability.*
+Personal site of Hussain Gandhi — DevOps Engineer working on Kubernetes, Terraform/Terragrunt, GitOps and observability.
 
 [![License](https://img.shields.io/badge/License-MIT-blue?style=flat-square)](LICENSE)
-[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-deployed-22C55E?style=flat-square&logo=github)](https://hussain.gandhi.biz)
-[![Zero Dependencies](https://img.shields.io/badge/build-zero%20deps-22C55E?style=flat-square)](#technology-stack)
-
-[Overview](#overview) • [Features](#features) • [Tech Stack](#technology-stack) • [Structure](#project-structure) • [Development](#local-development) • [Deployment](#deployment)
+[![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-deployed-15803d?style=flat-square&logo=github)](https://hussain.gandhi.biz)
 
 </div>
 
 ## Overview
 
-A fast, accessible, single-page portfolio site built with plain HTML, CSS, and JavaScript. No frameworks, no build steps, no JavaScript runtime — just static files served from GitHub Pages.
+A single-page site built with plain HTML, CSS and a small amount of JavaScript. There is no
+framework, bundler or runtime dependency: `docs/` is deployed to GitHub Pages exactly as it is
+in the repository.
 
-The design leans into a **terminal-inspired OLED dark theme** with a typing-effect hero, scroll-driven reveal animations, and a simulated terminal window. Every section tells a piece of the story: who Hussain is, what he works on, and how to reach him.
+- **Content first.** Everything is readable and navigable with JavaScript disabled; scripts only
+  add enhancements (mobile menu, current-section indicator, copy-email button).
+- **Light and dark themes** follow the operating-system preference.
+- **Accessible.** Semantic landmarks and headings, a working skip link, visible focus, 44px touch
+  targets, `prefers-reduced-motion` and forced-colors support. Targets WCAG 2.2 AA.
+- **Fast.** About 110 KB total on first load, two self-hosted fonts, no third-party requests.
+- **Discoverable.** Canonical URL, Open Graph/Twitter cards, `ProfilePage` structured data,
+  sitemap, robots.txt and a custom 404 page.
 
-## Features
-
-- **Zero Build Step** — Raw HTML, Vanilla CSS (custom properties), and vanilla JS. No npm, no bundler, no overhead.
-- **Terminal Aesthetic** — OLED black backgrounds, success-green accents, monospaced typography (`Space Grotesk` + `Archivo`), and an interactive terminal component in the about section.
-- **Typing Effect** — Name animation in the hero with a blinking cursor. Instant-render fallback when `prefers-reduced-motion` is set.
-- **Scroll Animations** — Elements fade in on scroll via `IntersectionObserver`. All animations respect the user's motion preferences.
-- **Responsive** — Grid and Flexbox layouts that adapt from small phones to large desktops. Collapsible hamburger navigation on mobile.
-- **Accessible** — Skip-to-content link, visible `:focus-visible` rings, keyboard-navigable menu, semantic HTML, and `aria-label` on icon-only controls.
-- **SEO Ready** — Meta tags, `robots.txt`, and `sitemap.xml` included.
-
-## Technology Stack
-
-| Layer | Technology |
-|-------|------------|
-| Structure | HTML5 |
-| Styling | Vanilla CSS (custom properties, CSS Grid, Flexbox) |
-| Logic | Vanilla JavaScript |
-| Icons | Font Awesome 7.0.1 |
-| Fonts | Google Fonts — Archivo (body) & Space Grotesk (mono) |
-| Hosting | GitHub Pages |
-| Domain | `hussain.gandhi.biz` |
-
-## Project Structure
+## Project structure
 
 ```
 .
-├── docs/                  # Deployed static site (GitHub Pages source)
-│   ├── index.html         # Single-page app — 6 sections
-│   ├── style.css          # Design tokens, layout, components, animations
-│   ├── script.js          # Typing effect, nav, scroll-to, observer logic
-│   ├── profile.png        # Hero avatar
-│   ├── favicon.svg        # SVG vector favicon
-│   ├── CNAME              # Custom domain record
-│   ├── robots.txt         # Crawler directives
-│   └── sitemap.xml        # Search engine sitemap
-├── generate_sitemap.sh    # Utility to regenerate the sitemap
+├── docs/                      # Deployed site (GitHub Pages source: main → /docs)
+│   ├── index.html             # The page
+│   ├── 404.html               # Not-found page (uses root-relative URLs)
+│   ├── style.css              # Design tokens, layout and components
+│   ├── script.js              # Progressive enhancements
+│   ├── fonts/                 # Self-hosted IBM Plex Sans (variable) + Plex Mono, Latin subset, OFL
+│   ├── profile.webp           # Portrait (288px) + profile-176.webp for small screens
+│   ├── og-image.png           # 1200×630 social preview
+│   ├── favicon.svg, apple-touch-icon.png
+│   ├── robots.txt, sitemap.xml, CNAME, .nojekyll
+├── tools/
+│   ├── generate-sitemap.sh    # Rebuilds docs/sitemap.xml with git-based <lastmod>
+│   └── og-image.html          # Source for docs/og-image.png
+├── package.json               # Dev-only lint tooling (not used by the deployed site)
 └── README.md
 ```
 
-## Local Development
+## Design system
 
-No toolchain required. Pick any method:
+All tokens live at the top of `docs/style.css`.
 
-<details open>
-<summary><b>Python HTTP server</b> (recommended)</summary>
+| Area | Decision |
+|------|----------|
+| Typography | IBM Plex Sans (variable, 100–700) for text, IBM Plex Mono for metadata such as dates and labels. Fluid type scale from `--text-xs` to `--text-display`. |
+| Colour | Neutral greys with one green accent (`#15803d` light / `#4ade80` dark). Every text token meets WCAG AA (≥ 4.5:1) on the page background in both themes. |
+| Spacing | 4px-based scale (`--space-1` … `--space-8`) plus a fluid `--space-section`. |
+| Layout | 72rem container. From 56rem, sections use a two-column grid with a sticky heading column. |
+| Breakpoints | Mobile first: 40rem (640px), 56rem (896px), 72rem (1152px). |
+| Components | Buttons (default, primary, large), tags, project cards, timeline, definition-list "facts", contact channels. Class names follow BEM (`block__element--modifier`). |
+| Motion | Only for state changes (hover, menu open), 120–200ms ease-out; all motion is disabled under `prefers-reduced-motion`. No scroll-triggered reveals, so content is never hidden while it loads. |
+
+## Local development
+
+No build step. Serve `docs/` with any static server:
 
 ```bash
-git clone https://github.com/HussainTechSavvy/hussain.gandhi.biz.git
-cd hussain.gandhi.biz
-python3 -m http.server 8000 --directory docs/
+python3 -m http.server 8000 --directory docs   # or: npm run serve
 ```
 
-Open `http://localhost:8000` in your browser.
+Then open <http://localhost:8000>.
 
-</details>
+### Linting
 
-<details>
-<summary><b>VS Code Live Server</b></summary>
+Optional, and requires Node.js 20+:
 
-1. Install the [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) extension.
-2. Right-click `docs/index.html` → **Open with Live Server**.
+```bash
+npm install
+npm run lint        # html-validate, stylelint, eslint
+```
 
-</details>
+### Sitemap
 
-<details>
-<summary><b>Open directly</b></summary>
+```bash
+./tools/generate-sitemap.sh   # or: npm run sitemap
+```
 
-Just open `docs/index.html` in any browser. Some features (like the CNAME redirect) only work when served via HTTP, but the UI renders fine for quick previews.
+### Social preview image
 
-</details>
+`docs/og-image.png` is a screenshot of `tools/og-image.html`. After editing the template, regenerate it with:
+
+```bash
+npx playwright install chromium   # first time only
+npx playwright screenshot --viewport-size=1200,630 --wait-for-timeout=500 \
+  "file://$PWD/tools/og-image.html" docs/og-image.png
+```
 
 ## Deployment
 
-The site is deployed to **GitHub Pages** from the `docs/` directory on the `main` branch.
-
-> [!TIP]
-> To deploy your own fork, go to **Settings** → **Pages**, set **Source** to `Deploy from a branch`, choose `main` and `/docs`.
+GitHub Pages serves the `docs/` folder of the `main` branch (Settings → Pages → *Deploy from a
+branch* → `main` / `/docs`). `docs/.nojekyll` skips the Jekyll build, because the site is already
+static. The custom domain is set by `docs/CNAME`.
 
 ```bash
-git push origin main   # GitHub Pages picks up docs/ automatically
+git push origin main
 ```
 
-The custom domain is configured via the `docs/CNAME` file. GitHub Pages sends a deployment notification on every push to `main`.
+GitHub Pages caches responses for 10 minutes, so changes can take that long to appear.

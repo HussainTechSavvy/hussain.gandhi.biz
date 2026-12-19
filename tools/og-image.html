@@ -1,0 +1,104 @@
+<!doctype html>
+<!--
+  Source for docs/og-image.png (1200×630 social preview).
+  Regenerate after editing — see "Social preview image" in README.md.
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>og-image</title>
+    <style>
+      @font-face {
+        font-family: "IBM Plex Sans";
+        font-weight: 100 700;
+        src: url("../docs/fonts/ibm-plex-sans-var.woff2") format("woff2");
+      }
+
+      @font-face {
+        font-family: "IBM Plex Mono";
+        font-weight: 400;
+        src: url("../docs/fonts/ibm-plex-mono-400.woff2") format("woff2");
+      }
+
+      html,
+      body {
+        width: 1200px;
+        height: 630px;
+        margin: 0;
+      }
+
+      body {
+        box-sizing: border-box;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 72px 80px;
+        background: #0e0f11;
+        color: #ecedee;
+        font-family: "IBM Plex Sans", sans-serif;
+      }
+
+      header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .mark {
+        width: 64px;
+        height: 64px;
+      }
+
+      .portrait {
+        width: 112px;
+        height: 112px;
+        border-radius: 999px;
+        border: 1px solid #26292e;
+        object-fit: cover;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 96px;
+        font-weight: 600;
+        line-height: 1.05;
+        letter-spacing: -0.03em;
+      }
+
+      p {
+        margin: 20px 0 0;
+        color: #b6babf;
+        font-size: 34px;
+        line-height: 1.35;
+      }
+
+      footer {
+        display: flex;
+        justify-content: space-between;
+        padding-top: 28px;
+        border-top: 1px solid #26292e;
+        color: #8d9198;
+        font-family: "IBM Plex Mono", monospace;
+        font-size: 26px;
+      }
+
+      footer span:first-child {
+        color: #4ade80;
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <img class="mark" src="../docs/favicon.svg" alt="">
+      <img class="portrait" src="../docs/profile.webp" alt="">
+    </header>
+    <main>
+      <h1>Hussain Gandhi</h1>
+      <p>DevOps Engineer — Kubernetes, Terraform/Terragrunt,<br>Flux CD GitOps and observability</p>
+    </main>
+    <footer>
+      <span>hussain.gandhi.biz</span>
+      <span>AWS · Google Cloud · Azure · DigitalOcean</span>
+    </footer>
+  </body>
+</html>
