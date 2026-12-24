@@ -89,9 +89,9 @@
           </button>
           <ul class="site-nav__list" id="site-nav-list">
             <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
             <li><a href="#skills">Skills</a></li>
             <li><a href="#experience">Experience</a></li>
-            <li><a href="#projects">Projects</a></li>
             <li><a href="#contact">Contact</a></li>
           </ul>
         </nav>
@@ -106,10 +106,10 @@
               <p class="eyebrow">DevOps Engineer · Rajkot, India · Remote (IST)</p>
               <h1 id="intro-title" class="intro__title">Hussain Gandhi</h1>
               <p class="intro__lede">
-                I build and operate multi-cloud infrastructure for multi-tenant SaaS platforms —
-                Kubernetes, Terraform/Terragrunt, Flux CD GitOps and end-to-end observability across
-                AWS, Google Cloud, Azure and DigitalOcean.
+                I make Kubernetes platforms safer to deploy to and cheaper to run, for multi-tenant
+                SaaS teams on AWS, Google Cloud, Azure and DigitalOcean.
               </p>
+              <p class="intro__tools">Kubernetes · Terraform/Terragrunt · Flux CD · Observability</p>
               <div class="intro__actions">
                 <a class="button button--primary" href="#contact">Get in touch</a>
                 <a class="button" href="#projects">View projects</a>
@@ -184,6 +184,85 @@
                 <dd>B.E. Computer Engineering, V.V.P. Engineering College (GTU)</dd>
               </div>
             </dl>
+          </div>
+        </div>
+      </section>
+
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <div class="container section__grid">
+          <h2 id="projects-title" class="section__title">Projects</h2>
+          <div class="section__body">
+            <div class="projects">
+              <article class="project">
+                <p class="project__kind">Open source</p>
+                <h3 class="project__title">
+                  <a class="project__link" href="https://github.com/HussainTechSavvy/clockify-quick-switch" rel="noopener">
+                    clockify-quick-switch
+                    <svg class="icon icon--sm" aria-hidden="true"><use href="#i-external"/></svg>
+                  </a>
+                </h3>
+                <p class="project__desc">
+                  A Bash CLI for switching Clockify projects directly from the terminal, with cached
+                  project IDs, fuzzy interactive matching, pre-commit validation hooks, GitHub Actions
+                  CI and Dependabot.
+                </p>
+                <ul class="tags" aria-label="Technologies">
+                  <li class="tag">Bash</li>
+                  <li class="tag">Linux CLI</li>
+                  <li class="tag">GitHub Actions</li>
+                  <li class="tag">Pre-commit</li>
+                  <li class="tag">Dependabot</li>
+                </ul>
+              </article>
+              <article class="project">
+                <p class="project__kind">Professional work</p>
+                <h3 class="project__title">GKE production isolation &amp; reliability</h3>
+                <p class="project__desc">
+                  Multi-zone production node isolation on Google Kubernetes Engine: dedicated tainted
+                  node pools, Pod Disruption Budgets, required anti-affinity, Kyverno PriorityClasses,
+                  and spot-node migration for 40 staging workloads across 6 releases.
+                </p>
+                <ul class="tags" aria-label="Technologies">
+                  <li class="tag">GKE</li>
+                  <li class="tag">Kubernetes</li>
+                  <li class="tag">Kyverno</li>
+                  <li class="tag">Helm</li>
+                  <li class="tag">Spot instances</li>
+                </ul>
+              </article>
+              <article class="project">
+                <p class="project__kind">Professional work</p>
+                <h3 class="project__title">Cloud SQL &amp; database observability</h3>
+                <p class="project__desc">
+                  Cloud SQL observability built from scratch: alert policies for CPU (&gt;80%),
+                  connection spikes (&gt;320) and disk throughput routed to Slack, with Query Insights
+                  and log_lock_waits enabled for deep slow-query diagnosis.
+                </p>
+                <ul class="tags" aria-label="Technologies">
+                  <li class="tag">Cloud SQL</li>
+                  <li class="tag">PostgreSQL</li>
+                  <li class="tag">Prometheus</li>
+                  <li class="tag">Alertmanager</li>
+                  <li class="tag">Slack API</li>
+                </ul>
+              </article>
+              <article class="project">
+                <p class="project__kind">Professional work</p>
+                <h3 class="project__title">Multi-account EKS &amp; Terragrunt estate</h3>
+                <p class="project__desc">
+                  An 8-cluster, multi-account AWS EKS estate standardized across 6 environments with
+                  Terraform/Terragrunt. Shared CD webhooks replaced by decoupled ECR → EventBridge
+                  pipelines across 90 repositories, and self-hosted CI runners moved to ARC scale sets.
+                </p>
+                <ul class="tags" aria-label="Technologies">
+                  <li class="tag">AWS EKS</li>
+                  <li class="tag">Terragrunt</li>
+                  <li class="tag">Terraform</li>
+                  <li class="tag">EventBridge</li>
+                  <li class="tag">ARC runners</li>
+                </ul>
+              </article>
+            </div>
           </div>
         </div>
       </section>
@@ -272,19 +351,24 @@
                   <h3 class="role__title">DevOps Engineer</h3>
                   <p class="role__org">Improwised Technologies Pvt. Ltd. · Rajkot, Gujarat, India</p>
                   <ul class="bullets">
-                    <li>Designed production isolation on GKE: configured dedicated tainted node pools across three zones, pinned production namespaces, applied PDBs and anti-affinity, moved 40 staging workloads to spot capacity, and configured Kyverno PriorityClasses for eviction ordering.</li>
-                    <li>Built Cloud SQL observability from scratch: defined multi-instance alert policies for CPU (&gt;80%), connections (&gt;320), and disk throughput routed to Slack; enabled Query Insights and log_lock_waits for deep slow-query diagnosis.</li>
-                    <li>Led Flux CD upgrades from 2.7.5 to 2.9.5: migrated 4 CRDs from v1beta2 to v1, removed duplicate blocking namespaces, and resolved chart label collisions/CRD version skew to unblock Kyverno 3.9.1 and Actions Runner Controller 0.15.0.</li>
-                    <li>Standardized an 8-cluster multi-account AWS EKS estate across 6 environments with Terraform/Terragrunt; upgraded Terraform (1.9.7 to 1.12.2) and AWS provider (5.33 to 6.2), added path-filtered CI/CD workflows, and applied ECR lifecycle rules across 90 repositories.</li>
-                    <li>Replaced shared CD webhooks with decoupled ECR → EventBridge → deployment pipelines across 90 repositories, eliminating cross-service mis-triggers and introducing rate-limited, authenticated API targets.</li>
-                    <li>Migrated self-hosted CI runners to Actions Runner Controller (ARC) scale sets on spot node pools; eliminated a 6.2 GB checkout download with blobless and shallow fetches, and shrank custom runner images.</li>
-                    <li>Maintained organization custom GitHub Actions runner images (Ubuntu 24.04), consolidated layers, reduced cache footprints, and authored the migration to official GitHub runner images.</li>
-                    <li>Consolidated duplicated Cloud SQL Terraform into a single for_each instance map (+82/−329 lines), added pre-commit gates (fmt, yamllint, gitleaks, conftest), and reviewed 700+ infrastructure pull requests.</li>
-                    <li>Reduced cloud database cost and risk: rightsized Cloud SQL instances (4 vCPU/16 GB to 2 vCPU/8 GB), disabled unneeded HA, retired stale instances behind 30-day export retention, and added Artifact Registry TTL cleanups.</li>
-                    <li>Engineered multi-AZ Azure AKS environments with automated maintenance and backup storage; orchestrated full GCP and AWS decommissions spanning 2 GKE clusters, Cloud SQL, KMS, DNS, and EKS.</li>
-                    <li>Upgraded HashiCorp Vault to 1.21.2, secured Alertmanager credentials into SOPS/KMS, configured Longhorn backup schedules for 31 stateful apps, and automated K3s control-plane upgrades with Rancher System Upgrade Controller.</li>
-                    <li>Delivered a two-day internal cloud computing workshop covering AWS fundamentals, IAM, storage, containers, and CI/CD, authoring the curriculum and slide deck.</li>
+                    <li>Eliminated cross-service deploy mis-triggers across 90 repositories by replacing shared CD webhooks with decoupled ECR → EventBridge pipelines and rate-limited, authenticated API targets.</li>
+                    <li>Isolated production on GKE with dedicated node pools across three zones, disruption budgets and anti-affinity, and moved 40 staging workloads to lower-cost spot capacity.</li>
+                    <li>Brought 8 AWS EKS clusters across 6 environments onto one Terraform/Terragrunt standard, with path-filtered CI/CD and ECR lifecycle rules.</li>
+                    <li>Removed a 6.2 GB checkout download from CI with blobless and shallow fetches, and moved self-hosted runners to autoscaling ARC scale sets on spot nodes.</li>
+                    <li>Cut cloud database cost and risk by halving oversized Cloud SQL instances (4 vCPU/16 GB to 2 vCPU/8 GB), disabling unneeded HA and retiring stale instances behind 30-day export retention.</li>
                   </ul>
+                  <details class="more">
+                    <summary class="more__summary">More from this role</summary>
+                    <ul class="bullets">
+                      <li>Built Cloud SQL observability from scratch: defined multi-instance alert policies for CPU (&gt;80%), connections (&gt;320), and disk throughput routed to Slack; enabled Query Insights and log_lock_waits for deep slow-query diagnosis.</li>
+                      <li>Led Flux CD upgrades from 2.7.5 to 2.9.5: migrated 4 CRDs from v1beta2 to v1, removed duplicate blocking namespaces, and resolved chart label collisions/CRD version skew to unblock Kyverno 3.9.1 and Actions Runner Controller 0.15.0.</li>
+                      <li>Maintained organization custom GitHub Actions runner images (Ubuntu 24.04), consolidated layers, reduced cache footprints, and authored the migration to official GitHub runner images.</li>
+                      <li>Consolidated duplicated Cloud SQL Terraform into a single for_each instance map (+82/−329 lines), added pre-commit gates (fmt, yamllint, gitleaks, conftest), and reviewed 700+ infrastructure pull requests.</li>
+                      <li>Engineered multi-AZ Azure AKS environments with automated maintenance and backup storage; orchestrated full GCP and AWS decommissions spanning 2 GKE clusters, Cloud SQL, KMS, DNS, and EKS.</li>
+                      <li>Upgraded HashiCorp Vault to 1.21.2, secured Alertmanager credentials into SOPS/KMS, configured Longhorn backup schedules for 31 stateful apps, and automated K3s control-plane upgrades with Rancher System Upgrade Controller.</li>
+                      <li>Delivered a two-day internal cloud computing workshop covering AWS fundamentals, IAM, storage, containers, and CI/CD, authoring the curriculum and slide deck.</li>
+                    </ul>
+                  </details>
                 </div>
               </li>
               <li class="role">
@@ -320,85 +404,6 @@
                 </div>
               </li>
             </ol>
-          </div>
-        </div>
-      </section>
-
-      <section id="projects" class="section" aria-labelledby="projects-title">
-        <div class="container section__grid">
-          <h2 id="projects-title" class="section__title">Projects</h2>
-          <div class="section__body">
-            <div class="projects">
-              <article class="project">
-                <p class="project__kind">Open source</p>
-                <h3 class="project__title">
-                  <a class="project__link" href="https://github.com/HussainTechSavvy/clockify-quick-switch" rel="noopener">
-                    clockify-quick-switch
-                    <svg class="icon icon--sm" aria-hidden="true"><use href="#i-external"/></svg>
-                  </a>
-                </h3>
-                <p class="project__desc">
-                  A Bash CLI for switching Clockify projects directly from the terminal, with cached
-                  project IDs, fuzzy interactive matching, pre-commit validation hooks, GitHub Actions
-                  CI and Dependabot.
-                </p>
-                <ul class="tags" aria-label="Technologies">
-                  <li class="tag">Bash</li>
-                  <li class="tag">Linux CLI</li>
-                  <li class="tag">GitHub Actions</li>
-                  <li class="tag">Pre-commit</li>
-                  <li class="tag">Dependabot</li>
-                </ul>
-              </article>
-              <article class="project">
-                <p class="project__kind">Professional work</p>
-                <h3 class="project__title">GKE production isolation &amp; reliability</h3>
-                <p class="project__desc">
-                  Multi-zone production node isolation on Google Kubernetes Engine: dedicated tainted
-                  node pools, Pod Disruption Budgets, required anti-affinity, Kyverno PriorityClasses,
-                  and spot-node migration for 40 staging workloads across 6 releases.
-                </p>
-                <ul class="tags" aria-label="Technologies">
-                  <li class="tag">GKE</li>
-                  <li class="tag">Kubernetes</li>
-                  <li class="tag">Kyverno</li>
-                  <li class="tag">Helm</li>
-                  <li class="tag">Spot instances</li>
-                </ul>
-              </article>
-              <article class="project">
-                <p class="project__kind">Professional work</p>
-                <h3 class="project__title">Cloud SQL &amp; database observability</h3>
-                <p class="project__desc">
-                  Cloud SQL observability built from scratch: alert policies for CPU (&gt;80%),
-                  connection spikes (&gt;320) and disk throughput routed to Slack, with Query Insights
-                  and log_lock_waits enabled for deep slow-query diagnosis.
-                </p>
-                <ul class="tags" aria-label="Technologies">
-                  <li class="tag">Cloud SQL</li>
-                  <li class="tag">PostgreSQL</li>
-                  <li class="tag">Prometheus</li>
-                  <li class="tag">Alertmanager</li>
-                  <li class="tag">Slack API</li>
-                </ul>
-              </article>
-              <article class="project">
-                <p class="project__kind">Professional work</p>
-                <h3 class="project__title">Multi-account EKS &amp; Terragrunt estate</h3>
-                <p class="project__desc">
-                  An 8-cluster, multi-account AWS EKS estate standardized across 6 environments with
-                  Terraform/Terragrunt. Shared CD webhooks replaced by decoupled ECR → EventBridge
-                  pipelines across 90 repositories, and self-hosted CI runners moved to ARC scale sets.
-                </p>
-                <ul class="tags" aria-label="Technologies">
-                  <li class="tag">AWS EKS</li>
-                  <li class="tag">Terragrunt</li>
-                  <li class="tag">Terraform</li>
-                  <li class="tag">EventBridge</li>
-                  <li class="tag">ARC runners</li>
-                </ul>
-              </article>
-            </div>
           </div>
         </div>
       </section>
