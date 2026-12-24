@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<!-- Source for docs/hussain-gandhi-resume.pdf. Rebuild with: npm run resume -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Hussain Gandhi — DevOps Engineer — Résumé</title>
+    <meta name="author" content="Hussain Gandhi">
+    <meta name="description" content="Résumé of Hussain Gandhi, DevOps Engineer">
+    <style>
+      @font-face {
+        font-family: "IBM Plex Sans";
+        src: url("../docs/fonts/ibm-plex-sans-var.woff2") format("woff2");
+      }
+
+      @page { size: A4; margin: 10mm 14mm; }
+      * { margin: 0; padding: 0; }
+      body { color: #17181a; font: 400 8.9pt/1.36 "IBM Plex Sans", sans-serif; font-variant-ligatures: none; }
+      a { color: inherit; text-decoration: none; }
+      h1 { font-size: 22pt; font-weight: 600; line-height: 1.15; }
+      .headline { margin-top: 1pt; color: #166534; font-size: 11pt; font-weight: 600; }
+      .contact { margin-top: 4pt; color: #46494e; font-size: 8.5pt; }
+      h2 { margin: 8pt 0 3pt; padding-bottom: 2pt; border-bottom: 0.75pt solid #c9c9c4; color: #166534; font-size: 10pt; font-weight: 600; }
+      h3 { font-size: 9.5pt; font-weight: 600; }
+      .meta { color: #46494e; }
+      ul { margin-top: 2pt; padding-left: 11pt; }
+      li { margin-top: 2pt; }
+      .role + .role { margin-top: 7pt; }
+      .skills p + p { margin-top: 1.5pt; }
+      b { font-weight: 600; }
+    </style>
+  </head>
+  <body>
+    <h1>Hussain Gandhi</h1>
+    <p class="headline">DevOps Engineer · Kubernetes, Terraform, GitOps, AWS / GCP / Azure</p>
+    <p class="contact">
+      Rajkot, Gujarat, India (Remote, IST with flexible overlap) |
+      <a href="mailto:gandhihussain515253@gmail.com">gandhihussain515253@gmail.com</a> |
+      <a href="tel:+919157859754">+91 91578 59754</a><br>
+      <a href="https://hussain.gandhi.biz/">hussain.gandhi.biz</a> |
+      <a href="https://www.linkedin.com/in/hussain-gandhi/">linkedin.com/in/hussain-gandhi</a> |
+      <a href="https://github.com/HussainTechSavvy">github.com/HussainTechSavvy</a>
+    </p>
+
+    <h2>Summary</h2>
+    <p>
+      DevOps engineer with 3+ years making Kubernetes platforms safer to deploy to and cheaper to run, for
+      multi-tenant SaaS teams on AWS, Google Cloud, Azure and DigitalOcean. Owns upgrades, migrations and
+      cost work end to end, including post-incident remediation.
+    </p>
+
+    <h2>Experience</h2>
+    <div class="role">
+      <h3>DevOps Engineer, Improwised Technologies Pvt. Ltd.</h3>
+      <p class="meta">Aug 2023 – Present | Rajkot, Gujarat, India</p>
+      <ul>
+        <li>Eliminated cross-service deploy mis-triggers across 90 repositories by replacing a shared CD webhook with per-service ECR to EventBridge routing and rate-limited, authenticated API destinations.</li>
+        <li>Isolated production on GKE with dedicated tainted node pools across three zones, pod disruption budgets, required anti-affinity and a Kyverno PriorityClass; moved 40 staging workloads to spot capacity over six releases.</li>
+        <li>Brought 8 AWS EKS clusters across 6 environments onto one Terraform/Terragrunt standard, with path-filtered CI/CD and ECR lifecycle rules; upgraded Terraform from 1.9.7 to 1.12.2 and the AWS provider from 5.33 to 6.2.</li>
+        <li>Removed a 6.2 GB history download from CI checkouts with blobless and shallow fetches, and migrated self-hosted runners to Actions Runner Controller scale sets on spot node pools.</li>
+        <li>Cut cloud database cost and risk by rightsizing Cloud SQL instances from 4 vCPU/16 GB to 2 vCPU/8 GB, disabling HA where it was not required and retiring instances behind 30-day export retention.</li>
+        <li>Built Cloud SQL observability from scratch: CPU, connection and disk-throughput alerts across four instances routed to Slack, with Query Insights and lock-wait logging for slow-query diagnosis.</li>
+        <li>Led Flux CD upgrades from 2.7.5 to 2.9.5, migrating four CRDs from v1beta2 to v1 and fixing the version skew that blocked Kyverno and Actions Runner Controller upgrades.</li>
+        <li>Consolidated duplicated Cloud SQL Terraform into one for_each instance map (+82/−329 lines), added pre-commit gates (terraform fmt, yamllint, gitleaks, conftest) and reviewed 700+ infrastructure pull requests.</li>
+        <li>Built a three-zone Azure AKS environment, and led a full GCP and AWS decommission covering 2 GKE clusters, Cloud SQL, KMS, DNS and EKS.</li>
+        <li>Upgraded HashiCorp Vault to 1.21.2, moved Alertmanager credentials into SOPS/KMS, defined Longhorn backups for 31 stateful applications and automated K3s control-plane upgrades.</li>
+        <li>Wrote and delivered a two-day internal workshop on AWS fundamentals, IAM, storage, containers and CI/CD.</li>
+      </ul>
+    </div>
+    <div class="role">
+      <h3>DevOps Engineer Intern, Improwised Technologies Pvt. Ltd.</h3>
+      <p class="meta">Jan 2023 – Jul 2023 | Rajkot, Gujarat, India</p>
+      <ul>
+        <li>Built the initial Flux CD GitOps structure for K3s clusters, onboarding cert-manager, Prometheus, Vaultwarden and Longhorn recurring backups.</li>
+        <li>Extended the shared Helm chart with pod security contexts, dnsConfig, CronJob history limits and ingress class support, and fixed a condition that prevented health checks from being disabled.</li>
+      </ul>
+    </div>
+
+    <h2>Skills</h2>
+    <div class="skills">
+      <p><b>Kubernetes:</b> EKS, GKE, AKS, K3s, Docker, Helm, Kustomize, Kyverno, Envoy Gateway</p>
+      <p><b>Infrastructure as code:</b> Terraform, OpenTofu, Terragrunt, reusable modules, remote state, Conftest</p>
+      <p><b>CI/CD and GitOps:</b> Flux CD, GitHub Actions, Actions Runner Controller, CircleCI, Docker Buildx, Dependabot</p>
+      <p><b>Cloud:</b> AWS (EKS, VPC, ECR, EventBridge, S3, IAM, SES, Route 53), Google Cloud (GKE, Cloud SQL, Artifact Registry, Cloud Monitoring), Azure (AKS, VNet, Blob Storage), DigitalOcean</p>
+      <p><b>Observability:</b> Prometheus, Grafana, Alertmanager, Loki, Cloud Monitoring, Uptime Kuma</p>
+      <p><b>Security, backup and data:</b> Vault, SOPS, least-privilege IAM, Gitleaks, Velero, Longhorn, PostgreSQL, MariaDB, CockroachDB</p>
+      <p><b>Languages and tools:</b> Bash, Python, YAML, Git, Linux</p>
+    </div>
+
+    <h2>Open source</h2>
+    <p><b><a href="https://github.com/HussainTechSavvy/clockify-quick-switch">clockify-quick-switch</a>:</b> Bash CLI for switching Clockify projects from the terminal, with cached project IDs, fuzzy matching and GitHub Actions CI. github.com/HussainTechSavvy/clockify-quick-switch</p>
+
+    <h2>Education</h2>
+    <p><b>B.E. Computer Engineering</b>, V.V.P. Engineering College, Rajkot (Gujarat Technological University), 2019 – 2023</p>
+  </body>
+</html>

@@ -10,6 +10,7 @@
     "lint:css": "stylelint \"docs/**/*.css\"",
     "lint:js": "eslint docs",
     "sitemap": "./tools/generate-sitemap.sh",
+    "resume": "weasyprint tools/resume.html docs/hussain-gandhi-resume.pdf",
     "serve": "python3 -m http.server 8000 --directory docs"
   },
   "devDependencies": {
