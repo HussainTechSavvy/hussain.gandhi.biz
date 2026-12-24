@@ -592,6 +592,13 @@ main:focus {
   line-height: 1.55;
 }
 
+.intro__tools {
+  margin-top: var(--space-4);
+  color: var(--color-text-muted);
+  font-family: var(--font-mono);
+  font-size: var(--text-sm);
+}
+
 .intro__actions {
   display: flex;
   flex-wrap: wrap;
@@ -774,6 +781,22 @@ main:focus {
 
 .bullets li::marker {
   color: var(--color-accent);
+}
+
+.more {
+  margin-top: var(--space-3);
+}
+
+.more__summary {
+  width: fit-content;
+  padding-block: var(--space-3);
+  font-size: var(--text-sm);
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.more__summary:hover {
+  color: var(--color-accent-text);
 }
 
 /* Projects */
