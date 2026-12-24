@@ -38,11 +38,13 @@ in the repository.
 │   ├── fonts/                 # Self-hosted IBM Plex Sans (variable) + Plex Mono, Latin subset, OFL
 │   ├── profile.webp           # Portrait (288px) + profile-176.webp for small screens
 │   ├── og-image.png           # 1200×630 social preview
+│   ├── hussain-gandhi-resume.pdf  # Résumé, built from tools/resume.html
 │   ├── favicon.svg, apple-touch-icon.png
 │   ├── robots.txt, sitemap.xml, CNAME, .nojekyll
 ├── tools/
 │   ├── generate-sitemap.sh    # Rebuilds docs/sitemap.xml with git-based <lastmod>
-│   └── og-image.html          # Source for docs/og-image.png
+│   ├── og-image.html          # Source for docs/og-image.png
+│   └── resume.html            # Source for the résumé PDF (`npm run resume`, needs WeasyPrint)
 ├── package.json               # Dev-only lint tooling (not used by the deployed site)
 └── README.md
 ```
